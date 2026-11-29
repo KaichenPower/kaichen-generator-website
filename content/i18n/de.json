@@ -1891,6 +1891,17 @@
         "Digitaler Controller mit Elektrostart",
         "Schallgedämmter Aufbau auf Anhänger, Werk Yangzhou"
       ]
+    },
+    "cummins-500kw-silent-diesel-generator": {
+      "name": "Cummins 500 kW Schallgedämmter Dieselgenerator",
+      "description": "Cummins-Dieselgenerator, 500 kW, schallgedämmt, montiert in unserem Werk in Yangzhou für Fabriken, Gewerbebauten und Rechenzentren mit geräuscharmer Not- und Dauerstromversorgung.",
+      "features": [
+        "Cummins KTAA19-G6A-Motor, 6 Zylinder, 1500 U/min, 50 Hz, dreiphasig",
+        "Dauerleistung 500 kW, 400/230 V",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart",
+        "Schallgedämmter Aufbau für Außenaufstellung, Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -82,6 +82,7 @@ This file lists the current exported product catalog and main page inventory for
 
 ## silent-canopy
 
+- Cummins 500kW Silent Diesel Generator — 687.5 kVA standby, image /images/products/cummins-500kw-silent.png
 - Kaichen 100-150kW Silent Diesel Generator — 188 kVA standby, image /images/products/kaichen-100-150kw-silent-diesel-generator.jpg
 - Kaichen 1000-1200kW Silent Diesel Generator — 1500 kVA standby, image /images/products/kaichen-1000-1200kw-silent-diesel-generator.jpg
 - Kaichen 160-200kW Silent Diesel Generator — 250 kVA standby, image /images/products/kaichen-160-200kw-silent-diesel-generator.jpg

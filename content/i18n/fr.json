@@ -1891,6 +1891,17 @@
         "Contrôleur numérique avec démarrage électrique",
         "Capot silencieux sur remorque, assemblage usine de Yangzhou"
       ]
+    },
+    "cummins-500kw-silent-diesel-generator": {
+      "name": "Cummins 500 kW Groupe diesel silencieux",
+      "description": "Groupe diesel silencieux Cummins de 500 kW assemblé dans notre usine de Yangzhou, destiné aux usines, bâtiments commerciaux et centres de données nécessitant une alimentation de secours et principale peu bruyante.",
+      "features": [
+        "Moteur Cummins KTAA19-G6A 6 cylindres, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 500 kW, 400/230 V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique",
+        "Capot insonorisé pour installation extérieure, assemblage usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

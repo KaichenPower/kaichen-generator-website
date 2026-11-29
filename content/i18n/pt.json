@@ -1891,6 +1891,17 @@
         "Controlador digital com partida elétrica",
         "Carroceria silenciada sobre reboque, fábrica de Yangzhou"
       ]
+    },
+    "cummins-500kw-silent-diesel-generator": {
+      "name": "Cummins 500 kW Gerador diesel silenciado",
+      "description": "Grupo a diesel silenciado Cummins de 500 kW fabricado em nossa fábrica de Yangzhou, para fábricas, edifícios comerciais e instalações de dados que precisam de reserva e potência principal com baixo ruído.",
+      "features": [
+        "Motor Cummins KTAA19-G6A de 6 cilindros, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 500 kW, 400/230 V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica",
+        "Carcasa insonorizada para instalação externa, fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

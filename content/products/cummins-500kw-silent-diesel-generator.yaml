@@ -1,0 +1,24 @@
+source: knowledge_base
+name: Cummins 500kW Silent Diesel Generator
+image: /images/products/cummins-500kw-silent.png
+brand: Cummins
+powerKVA: 687.5
+type: silent
+category: silent-canopy
+description: Cummins 500 kW silent diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and data facilities that need low-noise standby and prime power.
+features:
+  - Cummins KTAA19-G6A series 6-cylinder engine, 1500 rpm, 50Hz, 3-phase
+  - 500 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start
+  - Soundproof canopy for outdoor installation, Yangzhou factory assembly
+specs:
+  Prime power: 500 kW / 625 kVA
+  Standby power: 550 kW / 687.5 kVA
+  Engine: Cummins KTAA19-G6A / KTA19-G8A series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: ≤ 78 dB(A) @ 7m

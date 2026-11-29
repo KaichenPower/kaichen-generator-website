@@ -1891,6 +1891,17 @@
         "Kontrol digital dengan starter elektrik",
         "Kabinet senyap di trailer, rakitan pabrik Yangzhou"
       ]
+    },
+    "cummins-500kw-silent-diesel-generator": {
+      "name": "Cummins 500 kW Genset diesel senyap",
+      "description": "Genset diesel senyap Cummins 500 kW dirakit di pabrik Yangzhou kami, untuk pabrik, gedung komersial dan fasilitas data yang membutuhkan daya cadangan dan utama dengan tingkat kebisingan rendah.",
+      "features": [
+        "Mesin Cummins KTAA19-G6A 6 silinder, 1500 rpm, 50Hz, 3 fasa",
+        "Daya utama 500 kW, 400/230V",
+        "Alternator tanpa sikat self-excited dengan AVR",
+        "Kontrol digital dengan starter elektrik",
+        "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

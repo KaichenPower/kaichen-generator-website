@@ -1891,6 +1891,17 @@
         "Bộ điều khiển số khởi động điện",
         "Vỏ chống ồn trên rơ moóc, lắp ráp nhà máy Yangzhou"
       ]
+    },
+    "cummins-500kw-silent-diesel-generator": {
+      "name": "Cummins 500 kW Máy phát diesel chống ồn",
+      "description": "Tổ máy phát diesel chống ồn Cummins 500 kW lắp ráp tại nhà máy Yangzhou, dành cho nhà xưởng, tòa nhà thương mại và trung tâm dữ liệu cần điện dự phòng và chính với mức ồn thấp.",
+      "features": [
+        "Động cơ Cummins KTAA19-G6A 6 xi-lanh, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 500 kW, 400/230V",
+        "Máy phát không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển số khởi động điện",
+        "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {
