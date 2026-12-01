@@ -1902,6 +1902,17 @@
         "Bộ điều khiển số khởi động điện",
         "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
       ]
+    },
+    "cummins-200kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 200 kW Máy phát điện diesel di động trên rơ moóc",
+      "description": "Bộ máy phát điện diesel di động trên rơ moóc Cummins 200 kW lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho công trường, sự kiện ngoài trời và các công trình xa cần nguồn dự phòng và nguồn chính di chuyển được.",
+      "features": [
+        "Động cơ Cummins dòng 6LTAA8.9-G2 / 6LTAA8.9-G3, 1500 rpm, 50Hz, 3 pha",
+        "Công suất chính 200 kW, 400/230V",
+        "Alternator không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển kỹ thuật số khởi động điện",
+        "Bộ di động trên rơ moóc, sẵn sàng lưu hành, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

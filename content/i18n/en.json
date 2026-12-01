@@ -1873,6 +1873,17 @@
         "Digital controller with electric start",
         "Soundproof canopy for outdoor installation, Yangzhou factory assembly"
       ]
+    },
+    "cummins-200kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 200kW Mobile Trailer Diesel Generator",
+      "description": "Cummins 200 kW mobile trailer diesel generator set assembled at our Yangzhou factory, built for construction sites, outdoor events and remote projects that need transportable standby and prime power.",
+      "features": [
+        "Cummins 6LTAA8.9-G2 / 6LTAA8.9-G3 series engine, 1500 rpm, 50Hz, 3-phase",
+        "200 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start",
+        "Trailer-mounted mobile set, road-ready, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

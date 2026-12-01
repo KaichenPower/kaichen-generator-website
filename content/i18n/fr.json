@@ -1902,6 +1902,17 @@
         "Contrôleur numérique avec démarrage électrique",
         "Capot insonorisé pour installation extérieure, assemblage usine de Yangzhou"
       ]
+    },
+    "cummins-200kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 200 kW Groupe électrogène diesel mobile sur remorque",
+      "description": "Groupe électrogène diesel mobile sur remorque Cummins de 200 kW assemblé dans notre usine de Yangzhou, pour les chantiers, événements extérieurs et sites isolés nécessitant une alimentation secours et principale transportable.",
+      "features": [
+        "Moteur Cummins 6LTAA8.9-G2 / 6LTAA8.9-G3 série, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 200 kW, 400/230 V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique",
+        "Ensemble mobile sur remorque, prêt à la route, assemblage usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

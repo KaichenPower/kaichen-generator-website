@@ -14,6 +14,7 @@
 | Cummins 200kW silent generator | 采购选型 |
 | Cummins 500kW diesel generator | 采购选型 |
 | Cummins 500kW silent generator | 采购选型 |
+| Cummins 200kW mobile trailer generator | 采购选型 |
 | Weichai 200kW silent generator | 采购选型 |
 | Perkins 400kW silent generator | 采购选型 |
 | Volvo 300kW silent generator | 采购选型 |

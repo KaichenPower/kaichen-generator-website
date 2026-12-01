@@ -1902,6 +1902,17 @@
         "Digitaler Controller mit Elektrostart",
         "Schallgedämmter Aufbau für Außenaufstellung, Werk Yangzhou"
       ]
+    },
+    "cummins-200kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 200 kW Mobiler Dieselgenerator auf Anhänger",
+      "description": "Mobiler Dieselgenerator auf Anhänger von Cummins, 200 kW, montiert in unserem Werk in Yangzhou, für Baustellen, Außenveranstaltungen und abgelegene Projekte mit transportabler Not- und Dauerstromversorgung.",
+      "features": [
+        "Cummins 6LTAA8.9-G2 / 6LTAA8.9-G3 Motorenbaureihe, 1500 rpm, 50 Hz, 3-phasig",
+        "200 kW Grundleistung, 400/230 V",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitales Steuergerät mit Elektrostart",
+        "Mobile Einheit auf Anhänger, fahrbereit, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -49,6 +49,7 @@ This file lists the current exported product catalog and main page inventory for
 
 ## mobile-trailer
 
+- Cummins 200kW Mobile Trailer Diesel Generator — 275 kVA standby, image /images/products/cummins-200kw-mobile-trailer.jpg
 - Kaichen 100-120kW Mobile Trailer Diesel Generator — 150 kVA standby, image /images/products/kaichen-100-120kw-mobile-trailer-diesel-generator.jpg
 - Kaichen 120-150kW Mobile Trailer Diesel Generator — 188 kVA standby, image /images/products/kaichen-120-150kw-mobile-trailer-diesel-generator.jpg
 - Kaichen 200-300kW Mobile Trailer Diesel Generator — 375 kVA standby, image /images/products/kaichen-200-300kw-mobile-trailer-diesel-generator.jpg

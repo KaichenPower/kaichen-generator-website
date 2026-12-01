@@ -1902,6 +1902,17 @@
         "Kontrol digital dengan starter elektrik",
         "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
       ]
+    },
+    "cummins-200kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 200 kW Genset diesel trailer mobile",
+      "description": "Genset diesel trailer mobile Cummins 200 kW dirakit di pabrik Yangzhou kami, untuk lokasi konstruksi, acara luar ruangan dan proyek remote yang membutuhkan daya cadangan dan daya utama yang dapat dipindahkan.",
+      "features": [
+        "Mesin Cummins seri 6LTAA8.9-G2 / 6LTAA8.9-G3, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 200 kW, 400/230V",
+        "Alternator brushless self-excited dengan AVR",
+        "Pengontrol digital dengan starter elektrik",
+        "Unit mobile di trailer, siap jalan, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {
