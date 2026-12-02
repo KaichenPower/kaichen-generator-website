@@ -56,6 +56,9 @@
 | generator voltage unstable | 故障排查 |
 | generator abnormal noise | 故障排查 |
 | generator low oil pressure alarm | 故障排查 |
+| generator trips under load | 故障排查 |
+| generator drops power under load | 故障排查 |
+| motor starting kVA soft starter | 选型排查 |
 
 ### 2.2 维护保养
 | 关键词 | 搜索意图 |
@@ -125,6 +128,8 @@
 | Diesel Generator for Hospital Backup Power: Sizing Guide | diesel generator for hospital |
 | Diesel Generator Overheating: 8 Causes and How to Fix Them | generator overheating causes |
 | Diesel Generator Starts but Does Not Transfer Power: ATS, Breaker and AVR Checks | generator voltage unstable, ATS not transferring power |
+| Diesel Generator Exhaust Smoke Guide: Black, Blue and White Smoke Causes and Checks | generator exhaust smoke causes |
+| Why a Diesel Generator Trips or Drops Power Under Load: Capacity, Fuel Supply and Motor Starting Checks | generator trips under load, generator drops power under load |
 
 ---
 
@@ -133,4 +138,4 @@
 - 避免重复发布相同关键词的博客
 - 新关键词从知识库内容中补充
 
-**最后更新：2026-10-28**
+**最后更新：2026-12-02**
