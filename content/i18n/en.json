@@ -1884,6 +1884,17 @@
         "Digital controller with electric start",
         "Trailer-mounted mobile set, road-ready, Yangzhou factory assembly"
       ]
+    },
+    "cummins-600kw-silent-diesel-generator": {
+      "name": "Cummins 600 kW Silent Diesel Generator",
+      "description": "Cummins 600 kW silent diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and data facilities that need low-noise standby and prime power.",
+      "features": [
+        "Cummins KT38-G2 / QSK38-G8 series engine, 1500 rpm, 50Hz, 3-phase",
+        "600 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start",
+        "Soundproof canopy for outdoor installation, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

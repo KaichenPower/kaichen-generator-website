@@ -15,6 +15,7 @@
 | Cummins 500kW diesel generator | 采购选型 |
 | Cummins 500kW silent generator | 采购选型 |
 | Cummins 200kW mobile trailer generator | 采购选型 |
+| Cummins 600kW silent generator | 采购选型 |
 | Weichai 200kW silent generator | 采购选型 |
 | Perkins 400kW silent generator | 采购选型 |
 | Volvo 300kW silent generator | 采购选型 |
@@ -138,4 +139,4 @@
 - 避免重复发布相同关键词的博客
 - 新关键词从知识库内容中补充
 
-**最后更新：2026-12-02**
+**最后更新：2026-12-03**

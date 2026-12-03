@@ -1,0 +1,24 @@
+source: knowledge_base
+name: Cummins 600kW Silent Diesel Generator
+image: /images/products/cummins-600kw-silent.jpg
+brand: Cummins
+powerKVA: 825
+type: silent
+category: silent-canopy
+description: Cummins 600 kW silent diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and data facilities that need low-noise standby and prime power.
+features:
+  - Cummins KT38-G2 / QSK38-G8 series engine, 1500 rpm, 50Hz, 3-phase
+  - 600 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start
+  - Soundproof canopy for outdoor installation, Yangzhou factory assembly
+specs:
+  Prime power: 600 kW / 750 kVA
+  Standby power: 660 kW / 825 kVA
+  Engine: Cummins KT38-G2 / QSK38-G8 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: ≤ 78 dB(A) @ 7m

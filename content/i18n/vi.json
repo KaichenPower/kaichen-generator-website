@@ -1913,6 +1913,17 @@
         "Bộ điều khiển kỹ thuật số khởi động điện",
         "Bộ di động trên rơ moóc, sẵn sàng lưu hành, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "cummins-600kw-silent-diesel-generator": {
+      "name": "Cummins 600 kW Máy phát diesel chống ồn",
+      "description": "Tổ máy phát diesel chống ồn Cummins 600 kW lắp ráp tại nhà máy Yangzhou, dành cho nhà xưởng, tòa nhà thương mại và trung tâm dữ liệu cần điện dự phòng và chính với mức ồn thấp.",
+      "features": [
+        "Động cơ Cummins KT38-G2 / QSK38-G8 dòng, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 600 kW, 400/230V",
+        "Máy phát không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển số khởi động điện",
+        "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -1913,6 +1913,17 @@
         "Pengontrol digital dengan starter elektrik",
         "Unit mobile di trailer, siap jalan, perakitan pabrik Yangzhou"
       ]
+    },
+    "cummins-600kw-silent-diesel-generator": {
+      "name": "Cummins 600 kW Genset diesel senyap",
+      "description": "Genset diesel senyap Cummins 600 kW dirakit di pabrik Yangzhou kami, untuk pabrik, gedung komersial dan fasilitas data yang membutuhkan daya cadangan dan utama dengan tingkat kebisingan rendah.",
+      "features": [
+        "Mesin Cummins KT38-G2 / QSK38-G8 seri, 1500 rpm, 50Hz, 3 fasa",
+        "Daya utama 600 kW, 400/230V",
+        "Alternator tanpa sikat self-excited dengan AVR",
+        "Kontrol digital dengan starter elektrik",
+        "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {
