@@ -131,6 +131,7 @@
 | Diesel Generator Starts but Does Not Transfer Power: ATS, Breaker and AVR Checks | generator voltage unstable, ATS not transferring power |
 | Diesel Generator Exhaust Smoke Guide: Black, Blue and White Smoke Causes and Checks | generator exhaust smoke causes |
 | Why a Diesel Generator Trips or Drops Power Under Load: Capacity, Fuel Supply and Motor Starting Checks | generator trips under load, generator drops power under load |
+| Why a Diesel Generator Should Not Run on Very Low Load: Underloading, Wet Stacking and Load Bank Practice | generator underloading, wet stacking diesel generator, generator load bank test |
 
 ---
 
@@ -139,4 +140,4 @@
 - 避免重复发布相同关键词的博客
 - 新关键词从知识库内容中补充
 
-**最后更新：2026-12-03**
+**最后更新：2026-12-04**
