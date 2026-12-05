@@ -1,0 +1,26 @@
+source: knowledge_base
+name: Cummins 300kW Mobile Trailer Diesel Generator
+image: /images/products/cummins-300kw-mobile-trailer.png
+brand: Cummins
+powerKVA: 412.5
+type: mobile
+category: mobile-trailer
+description: Cummins 300 kW mobile trailer diesel generator set assembled at our Yangzhou factory, built for construction sites, outdoor events and remote projects that need transportable standby and prime power.
+features:
+  - Cummins QSZ13-G6 series engine, 1500 rpm, 50Hz, 3-phase
+  - 300 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start
+  - Trailer-mounted mobile set, road-ready, Yangzhou factory assembly
+specs:
+  Prime power: 300 kW / 375 kVA
+  Standby power: 330 kW / 412.5 kVA
+  Engine: Cummins QSZ13-G6 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: ≤ 78 dB(A) @ 7m
+  Trailer: Two-axle highway trailer
+  Fuel tank: 300L built-in

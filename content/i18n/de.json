@@ -1924,6 +1924,17 @@
         "Digitaler Controller mit Elektrostart",
         "Schallgedämmter Aufbau für Außenaufstellung, Werk Yangzhou"
       ]
+    },
+    "cummins-300kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 300 kW mobiler Dieselgenerator auf Anhänger",
+      "description": "Cummins 300 kW mobiler Dieselgenerator auf Anhänger, montiert in unserem Werk in Yangzhou, für Baustellen, Außenveranstaltungen und abgelegene Projekte, die transportable Not- und Dauerstromversorgung benötigen.",
+      "features": [
+        "Cummins QSZ13-G6 Baureihe Motor, 1500 rpm, 50 Hz, dreiphasig",
+        "300 kW Dauerleistung, 400/230 V",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart",
+        "Fahrbare Anhänger-Einheit, straßentauglich, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

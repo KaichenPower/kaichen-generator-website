@@ -1924,6 +1924,17 @@
         "Contrôleur numérique avec démarrage électrique",
         "Capot insonorisé pour installation extérieure, assemblage usine de Yangzhou"
       ]
+    },
+    "cummins-300kw-mobile-trailer-diesel-generator": {
+      "name": "Groupe électrogène diesel mobile sur remorque Cummins 300 kW",
+      "description": "Groupe électrogène diesel Cummins de 300 kW monté sur remorque, assemblé dans notre usine de Yangzhou, destiné aux chantiers, événements extérieurs et projets isolés nécessitant une puissance de secours et principale transportable.",
+      "features": [
+        "Moteur Cummins QSZ13-G6 série, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 300 kW, 400/230 V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique",
+        "Unité mobile sur remorque, prête à rouler, assemblée à l'usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -1924,6 +1924,17 @@
         "Elektrik marşlı dijital kontrol cihazı",
         "Dış mekan montajı için sessiz kabin, Yangzhou fabrikası montajı"
       ]
+    },
+    "cummins-300kw-mobile-trailer-diesel-generator": {
+      "name": "Cummins 300 kW Römorklu Mobil Dizel Jeneratör",
+      "description": "Şantiyeler, açık hava etkinlikleri ve uzak projeler için taşınabilir yedek ve ana güç gerektiren, Yangzhou fabrikamızda monte edilmiş Cummins 300 kW römorklu mobil dizel jeneratör seti.",
+      "features": [
+        "Cummins QSZ13-G6 seri motor, 1500 rpm, 50 Hz, 3 faz",
+        "300 kW ana güç, 400/230 V",
+        "AVR'li fırçasız kendi kendine uyartımlı alternatör",
+        "Elektrik marşlı dijital kontrol cihazı",
+        "Yola hazır römorklu mobil ünite, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

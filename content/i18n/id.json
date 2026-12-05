@@ -1924,6 +1924,17 @@
         "Kontrol digital dengan starter elektrik",
         "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
       ]
+    },
+    "cummins-300kw-mobile-trailer-diesel-generator": {
+      "name": "Genset diesel trailer mobile Cummins 300 kW",
+      "description": "Set genset diesel Cummins 300 kW dipasang di trailer dan dirakit di pabrik Yangzhou kami, untuk lokasi konstruksi, acara luar ruangan, dan proyek terpencil yang membutuhkan daya cadangan dan utama yang dapat dipindahkan.",
+      "features": [
+        "Mesin Cummins QSZ13-G6 seri, 1500 rpm, 50 Hz, tiga fase",
+        "Daya utama 300 kW, 400/230 V",
+        "Alternator tanpa sikat self-excited dengan AVR",
+        "Kontroler digital dengan starter listrik",
+        "Unit mobile di trailer siap jalan, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

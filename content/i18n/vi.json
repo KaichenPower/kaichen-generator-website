@@ -1924,6 +1924,17 @@
         "Bộ điều khiển số khởi động điện",
         "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
       ]
+    },
+    "cummins-300kw-mobile-trailer-diesel-generator": {
+      "name": "Máy phát điện diesel di động trên rơ moóc Cummins 300 kW",
+      "description": "Bộ máy phát điện diesel Cummins 300 kW gắn trên rơ moóc, lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho công trường, sự kiện ngoài trời và các dự án xa xôi cần nguồn điện dự phòng và chính di động được.",
+      "features": [
+        "Động cơ Cummins QSZ13-G6 dòng, 1500 vòng/phút, 50 Hz, ba pha",
+        "Công suất chính 300 kW, 400/230 V",
+        "Điện không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển kỹ thuật số khởi động điện",
+        "Bộ di động trên rơ moóc sẵn sàng lưu thông, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {
