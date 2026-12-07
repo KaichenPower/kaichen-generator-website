@@ -1906,6 +1906,17 @@
         "Digital controller with electric start",
         "Trailer-mounted mobile set, road-ready, Yangzhou factory assembly"
       ]
+    },
+    "perkins-800kw-silent-diesel-generator": {
+      "name": "Perkins 800kW Silent Diesel Generator",
+      "description": "Perkins 800 kW silent diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and data facilities that need low-noise standby and prime power.",
+      "features": [
+        "Perkins 4008TAG2 six-cylinder engine, 1500 rpm, 50Hz, 3-phase",
+        "800 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start",
+        "Soundproof canopy for outdoor installation, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

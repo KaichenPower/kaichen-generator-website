@@ -1935,6 +1935,17 @@
         "Bộ điều khiển kỹ thuật số khởi động điện",
         "Bộ di động trên rơ moóc sẵn sàng lưu thông, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "perkins-800kw-silent-diesel-generator": {
+      "name": "Perkins 800 kW Máy phát diesel chống ồn",
+      "description": "Tổ máy phát diesel chống ồn Perkins 800 kW lắp ráp tại nhà máy Yangzhou, dành cho nhà xưởng, tòa nhà thương mại và trung tâm dữ liệu cần điện dự phòng và chính với mức ồn thấp.",
+      "features": [
+        "Động cơ Perkins 4008TAG2 sáu xi-lanh, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 800 kW, 400/230V",
+        "Máy phát không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển số khởi động điện",
+        "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

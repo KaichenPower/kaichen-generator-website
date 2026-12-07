@@ -1,0 +1,24 @@
+source: knowledge_base
+name: Perkins 800kW Silent Diesel Generator
+image: /images/products/perkins-800kw-silent.jpg
+brand: Perkins
+powerKVA: 1100
+type: silent
+category: silent-canopy
+description: Perkins 800 kW silent diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and data facilities that need low-noise standby and prime power.
+features:
+  - Perkins 4008TAG2 six-cylinder engine, 1500 rpm, 50Hz, 3-phase
+  - 800 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start
+  - Soundproof canopy for outdoor installation, Yangzhou factory assembly
+specs:
+  Prime power: 800 kW / 1000 kVA
+  Standby power: 880 kW / 1100 kVA
+  Engine: Perkins 4008TAG2 series
+  Alternator: Brushless, self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 72–78 dB(A) at 7m

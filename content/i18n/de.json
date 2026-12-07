@@ -1935,6 +1935,17 @@
         "Digitaler Controller mit Elektrostart",
         "Fahrbare Anhänger-Einheit, straßentauglich, Montage im Werk Yangzhou"
       ]
+    },
+    "perkins-800kw-silent-diesel-generator": {
+      "name": "Perkins 800 kW Schallgedämmter Dieselgenerator",
+      "description": "Perkins-Dieselgenerator, 800 kW, schallgedämmt, montiert in unserem Werk in Yangzhou für Fabriken, Gewerbebauten und Rechenzentren mit geräuscharmer Not- und Dauerstromversorgung.",
+      "features": [
+        "Perkins 4008TAG2 Sechszylindermotor, 1500 U/min, 50 Hz, dreiphasig",
+        "Dauerleistung 800 kW, 400/230 V",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart",
+        "Schallgedämmter Aufbau für Außenaufstellung, Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

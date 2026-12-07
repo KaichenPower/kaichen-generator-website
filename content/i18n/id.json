@@ -1935,6 +1935,17 @@
         "Kontroler digital dengan starter listrik",
         "Unit mobile di trailer siap jalan, perakitan pabrik Yangzhou"
       ]
+    },
+    "perkins-800kw-silent-diesel-generator": {
+      "name": "Perkins 800 kW Genset diesel senyap",
+      "description": "Genset diesel senyap Perkins 800 kW dirakit di pabrik Yangzhou kami, untuk pabrik, gedung komersial dan fasilitas data yang membutuhkan daya cadangan dan utama dengan tingkat kebisingan rendah.",
+      "features": [
+        "Mesin Perkins 4008TAG2 enam silinder, 1500 rpm, 50Hz, 3 fasa",
+        "Daya utama 800 kW, 400/230V",
+        "Alternator tanpa sikat self-excited dengan AVR",
+        "Kontrol digital dengan starter elektrik",
+        "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

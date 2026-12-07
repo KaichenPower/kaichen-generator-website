@@ -1935,6 +1935,17 @@
         "Controlador digital com arranque elétrico",
         "Unidade móvel sobre reboque, pronta para rodar, montada na fábrica de Yangzhou"
       ]
+    },
+    "perkins-800kw-silent-diesel-generator": {
+      "name": "Perkins 800 kW Gerador diesel silenciado",
+      "description": "Grupo a diesel silenciado Perkins de 800 kW fabricado em nossa fábrica de Yangzhou, para fábricas, edifícios comerciais e instalações de dados que precisam de reserva e potência principal com baixo ruído.",
+      "features": [
+        "Motor Perkins 4008TAG2 de seis cilindros, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 800 kW, 400/230 V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica",
+        "Carcasa insonorizada para instalação externa, fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {
