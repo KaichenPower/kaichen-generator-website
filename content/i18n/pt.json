@@ -1946,6 +1946,17 @@
         "Controlador digital com partida elétrica",
         "Carcasa insonorizada para instalação externa, fábrica de Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Gerador Diesel Aberto",
+      "description": "Grupo gerador a diesel Perkins de 900 kW tipo aberto, montado em nossa fábrica de Yangzhou, para grandes fábricas, plantas e projetos comerciais que precisam de energia de reserva e principal confiável.",
+      "features": [
+        "Motor Perkins 4008-30TAG3, 1500 rpm, 50Hz, trifásico",
+        "Potência principal de 900 kW, 400/230V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica e monitoramento",
+        "Chassi de estrutura pesada com suportes antivibração, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

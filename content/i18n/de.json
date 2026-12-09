@@ -1946,6 +1946,17 @@
         "Digitaler Controller mit Elektrostart",
         "Schallgedämmter Aufbau für Außenaufstellung, Werk Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Offener Dieselgenerator",
+      "description": "Perkins 900 kW offener Dieselgenerator, montiert in unserem Werk in Yangzhou, für große Fabriken, Industrieanlagen und Gewerbeprojekte, die eine zuverlässige Not- und Netzersatzversorgung benötigen.",
+      "features": [
+        "Perkins 4008-30TAG3 Motor, 1500 rpm, 50Hz, dreiphasig",
+        "900 kW Grundleistung, 400/230V",
+        "Bürstenloser selbst erregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart und Überwachung",
+        "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

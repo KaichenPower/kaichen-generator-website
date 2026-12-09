@@ -1946,6 +1946,17 @@
         "Bộ điều khiển số khởi động điện",
         "Vỏ chống ồn lắp đặt ngoài trời, lắp ráp nhà máy Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Máy Phát Điện Diesel Perkins 900kW Kiểu Mở",
+      "description": "Tổ máy phát điện diesel Perkins 900 kW kiểu mở, lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho các nhà máy lớn, công trình và dự án thương mại cần nguồn điện dự phòng và chính ổn định.",
+      "features": [
+        "Động cơ Perkins 4008-30TAG3, 1500 rpm, 50Hz, 3 pha",
+        "Công suất chính 900 kW, 400/230V",
+        "Điện không chổi than tự kích thích có AVR",
+        "Bộ điều khiển kỹ thuật số với khởi động điện và giám sát",
+        "Khung chịu lực nặng có đệm chống rung, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

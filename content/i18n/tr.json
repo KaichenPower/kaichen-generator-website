@@ -1946,6 +1946,17 @@
         "Elektrik marşlı dijital kontrol cihazı",
         "Dış mekan montajı için sessiz kabin, Yangzhou fabrikası montajı"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda monte edilen, büyük fabrikalar, tesisler ve güvenilir yedek ve ana güç ihtiyacı olan ticari projeler için Perkins 900 kW açık tip dizel jeneratör seti.",
+      "features": [
+        "Perkins 4008-30TAG3 motor, 1500 rpm, 50Hz, üç fazlı",
+        "900 kW ana güç, 400/230V",
+        "AVR'li fırçasız kendi kendine uyartımlı alternatör",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

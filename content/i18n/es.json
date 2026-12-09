@@ -1946,6 +1946,17 @@
         "Controlador digital con arranque eléctrico",
         "Carcasa insonorizada para instalación exterior, fábrica de Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Generador Diésel Abierto",
+      "description": "Grupo electrógeno diésel Perkins de 900 kW de tipo abierto, montado en nuestra fábrica de Yangzhou, para grandes fábricas, plantas y proyectos comerciales que necesitan una alimentación de reserva y principal fiable.",
+      "features": [
+        "Motor Perkins 4008-30TAG3, 1500 rpm, 50Hz, trifásico",
+        "Potencia principal de 900 kW, 400/230V",
+        "Alternador sin escobillas autoexcitado con AVR",
+        "Controlador digital con arranque eléctrico y supervisión",
+        "Chasis de estructura pesada con soportes antivibración, ensamblaje en fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

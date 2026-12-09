@@ -1946,6 +1946,17 @@
         "Contrôleur numérique avec démarrage électrique",
         "Capot insonorisé pour installation extérieure, assemblage usine de Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Groupe Électrogène Diesel Ouvert",
+      "description": "Groupe électrogène diesel Perkins de 900 kW en version ouverte, assemblé dans notre usine de Yangzhou, destiné aux grandes usines, sites industriels et projets commerciaux nécessitant une alimentation de secours et principale fiable.",
+      "features": [
+        "Moteur Perkins 4008-30TAG3, 1500 tr/min, 50Hz, triphasé",
+        "Puissance principale 900 kW, 400/230V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique et surveillance",
+        "Châssis lourd avec supports antivibrants, assemblage en usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

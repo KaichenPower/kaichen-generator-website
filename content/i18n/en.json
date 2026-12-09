@@ -1917,6 +1917,17 @@
         "Digital controller with electric start",
         "Soundproof canopy for outdoor installation, Yangzhou factory assembly"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Perkins 900kW Open Diesel Generator",
+      "description": "Perkins 900 kW open diesel generator set assembled at our Yangzhou factory, built for large factories, plants and commercial projects that need dependable standby and prime power.",
+      "features": [
+        "Perkins 4008-30TAG3 engine, 1500 rpm, 50Hz, 3-phase",
+        "900 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start and monitoring",
+        "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

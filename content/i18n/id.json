@@ -1946,6 +1946,17 @@
         "Kontrol digital dengan starter elektrik",
         "Kabinet peredam suara untuk pemasangan luar ruangan, rakitan pabrik Yangzhou"
       ]
+    },
+    "perkins-900kw-open-diesel-generator": {
+      "name": "Genset Diesel Perkins 900kW Terbuka",
+      "description": "Set generator diesel Perkins 900 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik besar, industri dan proyek komersial yang membutuhkan daya cadangan dan utama yang andal.",
+      "features": [
+        "Mesin Perkins 4008-30TAG3, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 900 kW, 400/230V",
+        "Alternator brushless self-excited dengan AVR",
+        "Kontroler digital dengan starter listrik dan pemantauan",
+        "Rangka heavy-duty dengan dudukan anti-getaran, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {
