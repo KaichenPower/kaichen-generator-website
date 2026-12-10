@@ -158,6 +158,14 @@
       "post": "content/blog/generator-battery-keeps-going-flat.md",
       "published_on": "2026-12-08",
       "brand": "Cummins"
+    },
+    {
+      "source": "DOOSAN 200kW standard.jpg",
+      "sourceNode": "XUZQwmbeGi81j1k3lNXcdIA36hh",
+      "copied_to": "public/images/blog/generator-engine-oil-service.jpg",
+      "post": "content/blog/generator-engine-oil-service.md",
+      "published_on": "2026-12-10",
+      "brand": "Doosan"
     }
   ]
 }
