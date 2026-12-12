@@ -1957,6 +1957,17 @@
         "Contrôleur numérique avec démarrage électrique et surveillance",
         "Châssis lourd avec supports antivibrants, assemblage en usine de Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Groupe Électrogène Diesel Ouvert",
+      "description": "Groupe électrogène diesel Perkins de 200 kW en version ouverte, assemblé dans notre usine de Yangzhou, destiné aux usines, bâtiments commerciaux et installations moyennes nécessitant une alimentation principale et de secours fiable.",
+      "features": [
+        "Moteur Perkins 1206A-E70TTAG3, 1500 tr/min, 50Hz, triphasé",
+        "Puissance principale 200 kW, 400/230V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique et surveillance",
+        "Châssis lourd avec supports antivibrants, assemblage en usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

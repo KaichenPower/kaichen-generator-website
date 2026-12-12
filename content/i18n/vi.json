@@ -1957,6 +1957,17 @@
         "Bộ điều khiển kỹ thuật số với khởi động điện và giám sát",
         "Khung chịu lực nặng có đệm chống rung, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Máy Phát Điện Diesel Perkins 200kW Kiểu Mở",
+      "description": "Tổ máy phát điện diesel Perkins 200 kW kiểu mở, lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho nhà máy, công trình thương mại và các nhà máy quy mô vừa cần nguồn điện chính và dự phòng ổn định.",
+      "features": [
+        "Động cơ Perkins 1206A-E70TTAG3, 1500 rpm, 50Hz, 3 pha",
+        "Công suất chính 200 kW, 400/230V",
+        "Điện không chổi than tự kích thích có AVR",
+        "Bộ điều khiển kỹ thuật số với khởi động điện và giám sát",
+        "Khung chịu lực nặng có đệm chống rung, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

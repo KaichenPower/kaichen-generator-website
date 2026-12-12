@@ -1957,6 +1957,17 @@
         "Elektrikli çalıştırma ve izleme dijital kontrolörü",
         "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda monte edilen, fabrikalar, ticari binalar ve güvenilir ana ve yedek güce ihtiyaç duyan orta ölçekli tesisler için Perkins 200 kW açık tip dizel jeneratör seti.",
+      "features": [
+        "Perkins 1206A-E70TTAG3 motor, 1500 rpm, 50Hz, üç fazlı",
+        "200 kW ana güç, 400/230V",
+        "AVR'li fırçasız kendi kendine uyartımlı alternatör",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

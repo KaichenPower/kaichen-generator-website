@@ -1928,6 +1928,17 @@
         "Digital controller with electric start and monitoring",
         "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Open Diesel Generator",
+      "description": "Perkins 200 kW open diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and medium plants that need dependable prime and standby power.",
+      "features": [
+        "Perkins 1206A-E70TTAG3 engine, 1500 rpm, 50Hz, 3-phase",
+        "200 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start and monitoring",
+        "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

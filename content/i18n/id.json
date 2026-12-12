@@ -1957,6 +1957,17 @@
         "Kontroler digital dengan starter listrik dan pemantauan",
         "Rangka heavy-duty dengan dudukan anti-getaran, perakitan pabrik Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Genset Diesel Perkins 200kW Terbuka",
+      "description": "Set generator diesel Perkins 200 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik, gedung komersial dan pabrik menengah yang membutuhkan daya utama dan cadangan andal.",
+      "features": [
+        "Mesin Perkins 1206A-E70TTAG3, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 200 kW, 400/230V",
+        "Alternator brushless self-excited dengan AVR",
+        "Kontroler digital dengan starter listrik dan pemantauan",
+        "Rangka heavy-duty dengan dudukan anti-getaran, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

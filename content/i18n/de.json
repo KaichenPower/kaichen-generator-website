@@ -1957,6 +1957,17 @@
         "Digitaler Controller mit Elektrostart und Überwachung",
         "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Offener Dieselgenerator",
+      "description": "Perkins 200 kW offener Dieselgenerator, montiert in unserem Werk in Yangzhou, für Fabriken, Gewerbebauten und mittlere Industrieanlagen, die eine zuverlässige Haupt- und Notstromversorgung benötigen.",
+      "features": [
+        "Perkins 1206A-E70TTAG3 Motor, 1500 rpm, 50Hz, dreiphasig",
+        "200 kW Grundleistung, 400/230V",
+        "Bürstenloser selbst erregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart und Überwachung",
+        "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

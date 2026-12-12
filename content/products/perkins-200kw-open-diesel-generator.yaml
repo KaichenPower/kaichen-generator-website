@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Perkins 200kW Open Diesel Generator
+image: /images/products/perkins-200kw-open.png
+brand: Perkins
+powerKVA: 250
+type: open
+category: other-oem
+description: Perkins 200 kW open diesel generator set assembled at our Yangzhou factory, built for factories, commercial buildings and medium plants that need dependable prime and standby power.
+features:
+  - Perkins 1206A-E70TTAG3 engine, 1500 rpm, 50Hz, 3-phase
+  - 200 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start and monitoring
+  - Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly
+specs:
+  Prime power: 200 kW / 250 kVA
+  Standby power: 220 kW / 275 kVA
+  Engine: Perkins 1206A-E70TTAG3 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

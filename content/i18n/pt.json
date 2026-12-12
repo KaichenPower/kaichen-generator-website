@@ -1957,6 +1957,17 @@
         "Controlador digital com partida elétrica e monitoramento",
         "Chassi de estrutura pesada com suportes antivibração, montagem na fábrica de Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Gerador Diesel Aberto",
+      "description": "Grupo gerador a diesel Perkins de 200 kW tipo aberto, montado em nossa fábrica de Yangzhou, para fábricas, edifícios comerciais e plantas médias que precisam de energia principal e de reserva confiável.",
+      "features": [
+        "Motor Perkins 1206A-E70TTAG3, 1500 rpm, 50Hz, trifásico",
+        "Potência principal de 200 kW, 400/230V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica e monitoramento",
+        "Chassi de estrutura pesada com suportes antivibração, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

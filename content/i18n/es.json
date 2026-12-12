@@ -1957,6 +1957,17 @@
         "Controlador digital con arranque eléctrico y supervisión",
         "Chasis de estructura pesada con soportes antivibración, ensamblaje en fábrica de Yangzhou"
       ]
+    },
+    "perkins-200kw-open-diesel-generator": {
+      "name": "Perkins 200kW Generador Diésel Abierto",
+      "description": "Grupo electrógeno diésel Perkins de 200 kW de tipo abierto, montado en nuestra fábrica de Yangzhou, para fábricas, edificios comerciales y plantas medianas que necesitan una alimentación principal y de reserva fiable.",
+      "features": [
+        "Motor Perkins 1206A-E70TTAG3, 1500 rpm, 50Hz, trifásico",
+        "Potencia principal de 200 kW, 400/230V",
+        "Alternador sin escobillas autoexcitado con AVR",
+        "Controlador digital con arranque eléctrico y supervisión",
+        "Chasis de estructura pesada con soportes antivibración, ensamblaje en fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {
