@@ -1968,6 +1968,17 @@
         "Contrôleur numérique avec démarrage électrique et surveillance",
         "Châssis lourd avec supports antivibrants, assemblage en usine de Yangzhou"
       ]
+    },
+    "scania-360kw-open-diesel-generator": {
+      "name": "Scania 360 kW Groupe électrogène diesel ouvert",
+      "description": "Groupe électrogène diesel Scania de 360 kW de type ouvert, assemblé dans notre usine de Yangzhou, destiné aux usines industrielles, chantiers et installations avec des charges moteurs lourdes nécessitant une alimentation principale et de secours fiable.",
+      "features": [
+        "Moteur Scania DC13 507A 450, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 360 kW, 400/230 V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique et surveillance",
+        "Châssis renforcé avec supports antivibrants, assemblage en usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

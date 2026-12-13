@@ -1968,6 +1968,17 @@
         "Controlador digital com partida elétrica e monitoramento",
         "Chassi de estrutura pesada com suportes antivibração, montagem na fábrica de Yangzhou"
       ]
+    },
+    "scania-360kw-open-diesel-generator": {
+      "name": "Scania 360 kW Grupo gerador diesel aberto",
+      "description": "Grupo gerador a diesel Scania de 360 kW de estrutura aberta, montado em nossa fábrica de Yangzhou, para plantas industriais, obras e instalações com cargas de motores pesados que precisam de energia principal e reserva confiável.",
+      "features": [
+        "Motor Scania DC13 507A 450, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 360 kW, 400/230 V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica e monitorização",
+        "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

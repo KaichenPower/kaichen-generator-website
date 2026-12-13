@@ -100,6 +100,11 @@
       "slug": "perkins-200kw-open-diesel-generator",
       "image": "perkins-200kw-open.png",
       "sourceNode": "PPYxw0Al2i4r37kUm4WcL7ps6xh"
+    },
+    {
+      "slug": "scania-360kw-open-diesel-generator",
+      "image": "scania-360kw-open.png",
+      "sourceNode": "Zv0nw52lIijfb0kXzR0c9umJ6tf"
     }
   ]
 }

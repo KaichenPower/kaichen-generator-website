@@ -1968,6 +1968,17 @@
         "Elektrikli çalıştırma ve izleme dijital kontrolörü",
         "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
       ]
+    },
+    "scania-360kw-open-diesel-generator": {
+      "name": "Scania 360 kW Açık Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda montajlanan 360 kW Scania açık tip dizel jeneratör seti; ağır motor yüklerine sahip endüstriyel tesisler, şantiyeler ve güvenilir ana ve yedek güç gerektiren tesisler için tasarlanmıştır.",
+      "features": [
+        "Scania DC13 507A 450 motor, 1500 rpm, 50 Hz, 3 fazlı",
+        "360 kW ana güç, 400/230 V",
+        "Fırçasız kendinden uyarımlı alternatör AVR'li",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

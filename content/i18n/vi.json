@@ -1968,6 +1968,17 @@
         "Bộ điều khiển kỹ thuật số với khởi động điện và giám sát",
         "Khung chịu lực nặng có đệm chống rung, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "scania-360kw-open-diesel-generator": {
+      "name": "Scania 360 kW Máy phát điện diesel kiểu mở",
+      "description": "Bộ máy phát điện diesel Scania 360 kW kiểu hở, lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho nhà máy công nghiệp, công trường và cơ sở có tải động cơ nặng, cần nguồn điện chính và dự phòng đáng tin cậy.",
+      "features": [
+        "Động cơ Scania DC13 507A 450, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 360 kW, 400/230V",
+        "Điện cơ không chổi than tự kích thích có AVR",
+        "Bộ điều khiển kỹ thuật số khởi động điện và giám sát",
+        "Khung chịu lực với đệm chống rung, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

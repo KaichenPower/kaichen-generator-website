@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Scania 360kW Open Diesel Generator
+image: /images/products/scania-360kw-open.png
+brand: Scania
+powerKVA: 450
+type: open
+category: other-oem
+description: Scania 360 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, construction sites and facilities with motor-heavy loads that need dependable prime and standby power.
+features:
+  - Scania DC13 507A 450 engine, 1500 rpm, 50Hz, 3-phase
+  - 360 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start and monitoring
+  - Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly
+specs:
+  Prime power: 360 kW / 450 kVA
+  Standby power: 396 kW / 495 kVA
+  Engine: Scania DC13 507A 450 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts
