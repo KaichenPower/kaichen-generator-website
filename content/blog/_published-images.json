@@ -166,6 +166,14 @@
       "post": "content/blog/generator-engine-oil-service.md",
       "published_on": "2026-12-10",
       "brand": "Doosan"
+    },
+    {
+      "source": "Cummins 85kW silent.jpg",
+      "sourceNode": "EXRJw0xk7iuHFjkrm2KcrFtu6ke",
+      "copied_to": "public/images/blog/generator-air-filter-maintenance.jpg",
+      "post": "content/blog/generator-air-filter-maintenance.md",
+      "published_on": "2026-12-14",
+      "brand": "Cummins"
     }
   ]
 }
