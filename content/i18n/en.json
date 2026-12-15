@@ -1950,6 +1950,17 @@
         "Digital controller with electric start and monitoring",
         "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520kW Open Diesel Generator",
+      "description": "Mitsubishi 520 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and large commercial facilities that need dependable prime and standby power in a dedicated machine room.",
+      "features": [
+        "Mitsubishi S6R2-PTA-C engine, V-type, 1500 rpm, 50Hz, 3-phase",
+        "520 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start and monitoring",
+        "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

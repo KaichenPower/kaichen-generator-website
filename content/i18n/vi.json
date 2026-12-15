@@ -1979,6 +1979,17 @@
         "Bộ điều khiển kỹ thuật số khởi động điện và giám sát",
         "Khung chịu lực với đệm chống rung, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520 kW Máy phát điện diesel kiểu mở",
+      "description": "Bộ máy phát điện diesel Mitsubishi 520 kW kiểu hở, lắp ráp tại nhà máy Yangzhou của chúng tôi, dành cho nhà máy công nghiệp, dây chuyền sản xuất và cơ sở thương mại lớn cần nguồn điện chính và dự phòng đáng tin cậy trong phòng máy riêng.",
+      "features": [
+        "Động cơ Mitsubishi S6R2-PTA-C, kiểu V, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 520 kW, 400/230V",
+        "Điện cơ không chổi than tự kích thích có AVR",
+        "Bộ điều khiển kỹ thuật số khởi động điện và giám sát",
+        "Khung chịu lực với đệm chống rung, lắp ráp tại nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {

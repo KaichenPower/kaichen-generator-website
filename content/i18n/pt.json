@@ -1979,6 +1979,17 @@
         "Controlador digital com partida elétrica e monitorização",
         "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520 kW Grupo gerador diesel aberto",
+      "description": "Grupo gerador a diesel Mitsubishi de 520 kW de estrutura aberta, montado em nossa fábrica de Yangzhou, para plantas industriais, linhas de processo e grandes instalações comerciais que precisam de energia principal e reserva confiável em uma sala de máquinas dedicada.",
+      "features": [
+        "Motor Mitsubishi S6R2-PTA-C, em V, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 520 kW, 400/230 V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica e monitorização",
+        "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

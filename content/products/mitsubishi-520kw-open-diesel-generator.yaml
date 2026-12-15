@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Mitsubishi 520kW Open Diesel Generator
+image: /images/products/mitsubishi-520kw-open.jpg
+brand: Mitsubishi
+powerKVA: 650
+type: open
+category: other-oem
+description: Mitsubishi 520 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and large commercial facilities that need dependable prime and standby power in a dedicated machine room.
+features:
+  - Mitsubishi S6R2-PTA-C engine, V-type, 1500 rpm, 50Hz, 3-phase
+  - 520 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start and monitoring
+  - Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly
+specs:
+  Prime power: 520 kW / 650 kVA
+  Standby power: 572 kW / 715 kVA
+  Engine: Mitsubishi S6R2-PTA-C series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

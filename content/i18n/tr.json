@@ -1979,6 +1979,17 @@
         "Elektrikli çalıştırma ve izleme dijital kontrolörü",
         "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520 kW Açık Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda montajlanan 520 kW Mitsubishi açık tip dizel jeneratör seti; endüstriyel tesisler, üretim hatları ve ayrı bir makine dairesinde güvenilir ana ve yedek güç gerektiren büyük ticari yapılar için tasarlanmıştır.",
+      "features": [
+        "Mitsubishi S6R2-PTA-C motor, V tipi, 1500 rpm, 50 Hz, 3 fazlı",
+        "520 kW ana güç, 400/230 V",
+        "Fırçasız kendinden uyarımlı alternatör AVR'li",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

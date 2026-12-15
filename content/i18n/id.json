@@ -1979,6 +1979,17 @@
         "Kontroler digital dengan starter listrik dan pemantauan",
         "Rangka baja berat dengan dudukan anti-getar, perakitan pabrik Yangzhou"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520 kW Genset diesel terbuka",
+      "description": "Genset diesel Mitsubishi 520 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik industri, lini produksi dan fasilitas komersial besar yang membutuhkan daya utama dan siaga andal di ruang mesin khusus.",
+      "features": [
+        "Mesin Mitsubishi S6R2-PTA-C, tipe V, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 520 kW, 400/230V",
+        "Alternator tanpa sikat dengan eksitasi sendiri dan AVR",
+        "Kontroler digital dengan starter listrik dan pemantauan",
+        "Rangka baja berat dengan dudukan anti-getar, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -1979,6 +1979,17 @@
         "Contrôleur numérique avec démarrage électrique et surveillance",
         "Châssis renforcé avec supports antivibrants, assemblage en usine de Yangzhou"
       ]
+    },
+    "mitsubishi-520kw-open-diesel-generator": {
+      "name": "Mitsubishi 520 kW Groupe électrogène diesel ouvert",
+      "description": "Groupe électrogène diesel Mitsubishi de 520 kW de type ouvert, assemblé dans notre usine de Yangzhou, destiné aux usines industrielles, lignes de production et grandes installations commerciales nécessitant une alimentation principale et de secours fiable dans une salle des machines dédiée.",
+      "features": [
+        "Moteur Mitsubishi S6R2-PTA-C, en V, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 520 kW, 400/230 V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique et surveillance",
+        "Châssis renforcé avec supports antivibrants, assemblage en usine de Yangzhou"
+      ]
     }
   },
   "cookie": {
