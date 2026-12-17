@@ -1990,6 +1990,17 @@
         "Kontroler digital dengan starter listrik dan pemantauan",
         "Rangka baja berat dengan dudukan anti-getar, perakitan pabrik Yangzhou"
       ]
+    },
+    "volvo-202kw-open-diesel-generator": {
+      "name": "Volvo 202 kW Genset diesel terbuka",
+      "description": "Genset diesel Volvo 202 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik industri, lini produksi dan fasilitas komersial yang membutuhkan daya utama dan siaga andal di ruang mesin khusus.",
+      "features": [
+        "Mesin Volvo TAD841GE, enam silinder segaris, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 202 kW, 400/230V",
+        "Alternator tanpa sikat dengan eksitasi sendiri dan AVR",
+        "Kontroler digital dengan starter listrik dan pemantauan",
+        "Rangka baja berat dengan dudukan anti-getar, perakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

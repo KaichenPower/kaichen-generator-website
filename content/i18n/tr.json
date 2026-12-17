@@ -1990,6 +1990,17 @@
         "Elektrikli çalıştırma ve izleme dijital kontrolörü",
         "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
       ]
+    },
+    "volvo-202kw-open-diesel-generator": {
+      "name": "Volvo 202 kW Açık Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda montajlanan 202 kW Volvo açık tip dizel jeneratör seti; endüstriyel tesisler, üretim hatları ve ayrı bir makine dairesinde güvenilir ana ve yedek güç gerektiren ticari yapılar için tasarlanmıştır.",
+      "features": [
+        "Volvo TAD841GE motor, sıralı altı silindir, 1500 rpm, 50 Hz, 3 fazlı",
+        "202 kW ana güç, 400/230 V",
+        "Fırçasız kendinden uyarımlı alternatör AVR'li",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

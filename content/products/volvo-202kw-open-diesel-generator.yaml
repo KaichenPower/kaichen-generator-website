@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Volvo 202kW Open Diesel Generator
+image: /images/products/volvo-202kw-open.png
+brand: Volvo
+powerKVA: 253
+type: open
+category: volvo
+description: Volvo 202 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and commercial facilities that need dependable prime and standby power in a dedicated machine room.
+features:
+  - Volvo TAD841GE six-cylinder engine, 1500 rpm, 50Hz, 3-phase
+  - 202 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start and monitoring
+  - Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly
+specs:
+  Prime power: 202 kW / 252.5 kVA
+  Standby power: 222 kW / 277.8 kVA
+  Engine: Volvo TAD841GE series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

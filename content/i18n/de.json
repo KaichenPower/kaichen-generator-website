@@ -1990,6 +1990,17 @@
         "Digitaler Steuerungscontroller mit Elektrostart und Überwachung",
         "Schwerer Grundrahmen mit Antivibrationshalterungen, Montage im Werk Yangzhou"
       ]
+    },
+    "volvo-202kw-open-diesel-generator": {
+      "name": "Volvo 202-kW Offener Dieselgenerator",
+      "description": "Offener 202-kW-Dieselgenerator von Volvo, montiert in unserem Werk in Yangzhou, für Industriebetriebe, Fertigungslinien und gewerbliche Anlagen, die zuverlässige Grund- und Notstromversorgung in einem separaten Maschinenraum benötigen.",
+      "features": [
+        "Volvo-TAD841GE-Motor, Reihensechszylinder, 1500 U/min, 50 Hz, 3-phasig",
+        "202 kW Grundleistung, 400/230 V",
+        "Bürstenlose selbsterregte Lichtmaschine mit AVR",
+        "Digitaler Steuerungscontroller mit Elektrostart und Überwachung",
+        "Schwerer Grundrahmen mit Antivibrationshalterungen, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {
