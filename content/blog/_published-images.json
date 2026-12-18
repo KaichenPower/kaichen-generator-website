@@ -182,6 +182,14 @@
       "post": "content/blog/generator-ats-transfer-switch.md",
       "published_on": "2026-12-16",
       "brand": "Perkins"
+    },
+    {
+      "source": "Cummins 50kW standard.jpg",
+      "sourceNode": "MVdcwoGDHifu8qkIfK0cGBzQ6ih",
+      "copied_to": "public/images/blog/generator-speed-frequency-hunting.jpg",
+      "post": "content/blog/generator-speed-frequency-hunting.md",
+      "published_on": "2026-12-18",
+      "brand": "Cummins"
     }
   ]
 }
