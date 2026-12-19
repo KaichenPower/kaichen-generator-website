@@ -2001,6 +2001,17 @@
         "Kontroler digital dengan starter listrik dan pemantauan",
         "Rangka baja berat dengan dudukan anti-getar, perakitan pabrik Yangzhou"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302 kW Genset Diesel Terbuka",
+      "description": "Genset diesel Volvo 302 kW tipe terbuka, dirakit di pabrik kami di Yangzhou, untuk pabrik industri, jalur produksi, dan fasilitas komersial yang membutuhkan daya utama dan cadangan andal di ruang mesin khusus.",
+      "features": [
+        "Mesin Volvo TAD1343GE-B enam silinder segaris, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 302 kW, 400/230V",
+        "Alternator brushless self-excited dengan AVR",
+        "Kontroler digital dengan start elektrik dan pemantauan",
+        "Rangka berat dengan dudukan anti getaran, perakitan di pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

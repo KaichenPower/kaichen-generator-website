@@ -2001,6 +2001,17 @@
         "Elektrikli çalıştırma ve izleme dijital kontrolörü",
         "Anti-vibrasyonlu yataklı ağır şasi, Yangzhou fabrikası montajı"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302 kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda monte edilmiş Volvo 302 kW açık tip dizel jeneratör seti; kendi makine dairesinde güvenilir ana ve yedek güç gerektiren tesisler, üretim hatları ve ticari yapılar için.",
+      "features": [
+        "Volvo TAD1343GE-B sıra altı silindirli motor, 1500 rpm, 50 Hz, 3 faz",
+        "302 kW ana güç, 400/230V",
+        "AVR'li fırçasız kendi kendine uyartımlı alternatör",
+        "Elektrikli marş ve izleme özellikli dijital kontrolör",
+        "Titreşim önleyici mesnetli ağır şasi, Yangzhou fabrikası montajı"
+      ]
     }
   },
   "cookie": {

@@ -2001,6 +2001,17 @@
         "Contrôleur numérique avec démarrage électrique et surveillance",
         "Châssis renforcé avec supports antivibrants, assemblage en usine de Yangzhou"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302 kW Groupe Électrogène Diésel Ouvert",
+      "description": "Groupe électrogène diésel Volvo de 302 kW de type ouvert, assemblé dans notre usine de Yangzhou, pour les sites industriels, lignes de production et établissements commerciaux qui nécessitent une alimentation principale et de secours fiable dans une salle des machines dédiée.",
+      "features": [
+        "Moteur Volvo TAD1343GE-B six cylindres en ligne, 1500 rpm, 50 Hz, triphasé",
+        "Puissance principale 302 kW, 400/230V",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique et surveillance",
+        "Châssis lourd avec supports antivibratoires, assemblage à l'usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -1972,6 +1972,17 @@
         "Digital controller with electric start and monitoring",
         "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302kW Open Diesel Generator",
+      "description": "Volvo 302 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and commercial facilities that need dependable prime and standby power in a dedicated machine room.",
+      "features": [
+        "Volvo TAD1343GE-B six-cylinder engine, 1500 rpm, 50Hz, 3-phase",
+        "302 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start and monitoring",
+        "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

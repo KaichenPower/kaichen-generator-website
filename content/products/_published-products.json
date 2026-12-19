@@ -115,6 +115,11 @@
       "slug": "volvo-202kw-open-diesel-generator",
       "image": "volvo-202kw-open.png",
       "sourceNode": "Y8vBwllEhiy0TJkrpDpcFm8W6se"
+    },
+    {
+      "slug": "volvo-302kw-open-diesel-generator",
+      "image": "volvo-302kw-open.png",
+      "sourceNode": "XRlFwKdVCibcjokBxRIcFrXK6mh"
     }
   ]
 }

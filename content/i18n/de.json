@@ -2001,6 +2001,17 @@
         "Digitaler Steuerungscontroller mit Elektrostart und Überwachung",
         "Schwerer Grundrahmen mit Antivibrationshalterungen, Montage im Werk Yangzhou"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302 kW Offener Dieselgenerator",
+      "description": "Volvo 302 kW offener Dieselgenerator, montiert in unserem Werk in Yangzhou, für Industrieanlagen, Produktionslinien und Gewerbeobjekte, die eine zuverlässige Haupt- und Notstromversorgung in einem eigenen Maschinenraum benötigen.",
+      "features": [
+        "Volvo TAD1343GE-B Reihensechszylinder-Motor, 1500 rpm, 50 Hz, 3-phasig",
+        "302 kW Dauerleistung, 400/230V",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart und Überwachung",
+        "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -2001,6 +2001,17 @@
         "Controlador digital com partida elétrica e monitorização",
         "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
       ]
+    },
+    "volvo-302kw-open-diesel-generator": {
+      "name": "Volvo 302 kW Grupo Gerador a Diesel Aberto",
+      "description": "Grupo gerador a diesel Volvo de 302 kW de tipo aberto, montado em nossa fábrica de Yangzhou, para plantas industriais, linhas de produção e instalações comerciais que precisam de energia principal e reserva confiável em uma sala de máquinas dedicada.",
+      "features": [
+        "Motor Volvo TAD1343GE-B de seis cilindros em linha, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 302 kW, 400/230V",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica e monitoramento",
+        "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {
