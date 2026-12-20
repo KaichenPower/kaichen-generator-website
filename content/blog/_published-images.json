@@ -190,6 +190,14 @@
       "post": "content/blog/generator-speed-frequency-hunting.md",
       "published_on": "2026-12-18",
       "brand": "Cummins"
+    },
+    {
+      "source": "Perkins 200kW standard.jpg",
+      "sourceNode": "YjaAwReXKifZlwkRA9gcmtWb6GW",
+      "copied_to": "public/images/blog/generator-oil-fuel-leak-common-seep-points.jpg",
+      "post": "content/blog/generator-oil-fuel-leak-common-seep-points.md",
+      "published_on": "2026-12-20",
+      "brand": "Perkins"
     }
   ]
 }
