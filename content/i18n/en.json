@@ -1940,6 +1940,17 @@
         "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
       ]
     },
+    "perkins-500kw-open-diesel-generator": {
+      "name": "Perkins 500kW Open Diesel Generator",
+      "description": "Perkins 500 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and large commercial facilities that need dependable prime and standby power in a dedicated machine room.",
+      "features": [
+        "Perkins 2806A-E18TAG2 six-cylinder engine, 1500 rpm, 50Hz, 3-phase",
+        "500 kW prime power, 400/230V",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start and monitoring",
+        "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
+      ]
+    },
     "scania-360kw-open-diesel-generator": {
       "name": "Scania 360kW Open Diesel Generator",
       "description": "Scania 360 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, construction sites and facilities with motor-heavy loads that need dependable prime and standby power.",

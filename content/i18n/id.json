@@ -1969,6 +1969,17 @@
         "Rangka heavy-duty dengan dudukan anti-getaran, perakitan pabrik Yangzhou"
       ]
     },
+    "perkins-500kw-open-diesel-generator": {
+      "name": "Genset Diesel Perkins 500kW Terbuka",
+      "description": "Set generator diesel Perkins 500 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik industri, jalur produksi dan fasilitas komersial besar yang membutuhkan daya utama dan cadangan andal di ruang mesin khusus.",
+      "features": [
+        "Mesin Perkins 2806A-E18TAG2 enam silinder, 1500 rpm, 50Hz, 3 fase",
+        "Daya utama 500 kW, 400/230V",
+        "Alternator brushless self-excited dengan AVR",
+        "Kontroler digital dengan starter listrik dan pemantauan",
+        "Rangka heavy-duty dengan dudukan anti-getaran, perakitan pabrik Yangzhou"
+      ]
+    },
     "scania-360kw-open-diesel-generator": {
       "name": "Scania 360 kW Genset diesel terbuka",
       "description": "Genset diesel Scania 360 kW tipe terbuka, dirakit di pabrik Yangzhou kami, untuk pabrik industri, lokasi konstruksi dan fasilitas dengan beban motor berat yang membutuhkan daya utama dan siaga yang andal.",

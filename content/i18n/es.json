@@ -1969,6 +1969,17 @@
         "Chasis de estructura pesada con soportes antivibración, ensamblaje en fábrica de Yangzhou"
       ]
     },
+    "perkins-500kw-open-diesel-generator": {
+      "name": "Perkins 500kW Generador Diésel Abierto",
+      "description": "Grupo electrógeno diésel Perkins de 500 kW de tipo abierto, montado en nuestra fábrica de Yangzhou, para plantas industriales, líneas de producción y grandes instalaciones comerciales que necesitan alimentación principal y de reserva fiable en una sala de máquinas dedicada.",
+      "features": [
+        "Motor Perkins 2806A-E18TAG2 de seis cilindros, 1500 rpm, 50Hz, trifásico",
+        "Potencia principal de 500 kW, 400/230V",
+        "Alternador sin escobillas autoexcitado con AVR",
+        "Controlador digital con arranque eléctrico y supervisión",
+        "Chasis de estructura pesada con soportes antivibración, ensamblaje en fábrica de Yangzhou"
+      ]
+    },
     "scania-360kw-open-diesel-generator": {
       "name": "Scania 360 kW Generador diésel abierto",
       "description": "Grupo electrógeno diésel Scania de 360 kW de tipo abierto, ensamblado en nuestra fábrica de Yangzhou, para plantas industriales, obras e instalaciones con cargas de motores pesadas que necesitan una alimentación principal y de reserva fiable.",

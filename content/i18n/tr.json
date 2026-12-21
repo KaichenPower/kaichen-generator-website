@@ -1969,6 +1969,17 @@
         "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
       ]
     },
+    "perkins-500kw-open-diesel-generator": {
+      "name": "Perkins 500kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda monte edilen, sanayi tesisleri, üretim hatları ve ayrı bir makine dairesinde güvenilir ana ve yedek güce ihtiyaç duyan büyük ticari yapılar için Perkins 500 kW açık tip dizel jeneratör seti.",
+      "features": [
+        "Perkins 2806A-E18TAG2 altı silindirli motor, 1500 rpm, 50Hz, üç fazlı",
+        "500 kW ana güç, 400/230V",
+        "AVR'li fırçasız kendi kendine uyartımlı alternatör",
+        "Elektrikli çalıştırma ve izleme dijital kontrolörü",
+        "Anti-vibrasyon destekli ağır şasi, Yangzhou fabrikası montajı"
+      ]
+    },
     "scania-360kw-open-diesel-generator": {
       "name": "Scania 360 kW Açık Dizel Jeneratör",
       "description": "Yangzhou fabrikamızda montajlanan 360 kW Scania açık tip dizel jeneratör seti; ağır motor yüklerine sahip endüstriyel tesisler, şantiyeler ve güvenilir ana ve yedek güç gerektiren tesisler için tasarlanmıştır.",

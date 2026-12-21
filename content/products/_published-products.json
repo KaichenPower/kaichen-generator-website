@@ -120,6 +120,11 @@
       "slug": "volvo-302kw-open-diesel-generator",
       "image": "volvo-302kw-open.png",
       "sourceNode": "XRlFwKdVCibcjokBxRIcFrXK6mh"
+    },
+    {
+      "slug": "perkins-500kw-open-diesel-generator",
+      "image": "perkins-500kw-open.png",
+      "sourceNode": "WqX9wn4wni32rak5F74clDSF64f"
     }
   ]
 }

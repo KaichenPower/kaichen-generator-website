@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Perkins 500kW Open Diesel Generator
+image: /images/products/perkins-500kw-open.png
+brand: Perkins
+powerKVA: 625
+type: open
+category: other-oem
+description: Perkins 500 kW open diesel generator set assembled at our Yangzhou factory, built for industrial plants, processing lines and large commercial facilities that need dependable prime and standby power in a dedicated machine room.
+features:
+  - Perkins 2806A-E18TAG2 six-cylinder engine, 1500 rpm, 50Hz, 3-phase
+  - 500 kW prime power, 400/230V
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start and monitoring
+  - Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly
+specs:
+  Prime power: 500 kW / 625 kVA
+  Standby power: 550 kW / 687.5 kVA
+  Engine: Perkins 2806A-E18TAG2 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

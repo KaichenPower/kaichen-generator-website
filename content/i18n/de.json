@@ -1969,6 +1969,17 @@
         "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
       ]
     },
+    "perkins-500kw-open-diesel-generator": {
+      "name": "Perkins 500kW Offener Dieselgenerator",
+      "description": "Perkins 500 kW offener Dieselgenerator, montiert in unserem Werk in Yangzhou, für Industriebetriebe, Fertigungslinien und große Gewerbebauten, die eine zuverlässige Haupt- und Notstromversorgung in einem eigenen Maschinenraum benötigen.",
+      "features": [
+        "Perkins 2806A-E18TAG2 Sechszylindermotor, 1500 rpm, 50Hz, dreiphasig",
+        "500 kW Grundleistung, 400/230V",
+        "Bürstenloser selbst erregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart und Überwachung",
+        "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
+      ]
+    },
     "scania-360kw-open-diesel-generator": {
       "name": "Scania 360 kW Offener Dieselgenerator",
       "description": "Offener 360-kW-Dieselgenerator von Scania, montiert in unserem Werk in Yangzhou, für Industriebetriebe, Baustellen und Anlagen mit Motorlasten, die verlässliche Grund- und Notstromversorgung benötigen.",
