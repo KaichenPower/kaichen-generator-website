@@ -2023,6 +2023,17 @@
         "Digitaler Controller mit Elektrostart und Überwachung",
         "Schwerer Rahmen mit Schwingungsdämpfern, Montage im Werk Yangzhou"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600 kW Schallgedämmter Dieselgenerator",
+      "description": "Schallgedämmter Weichai-Dieselgenerator mit 600 kW, montiert in unserem Werk in Yangzhou und als komplettes Schallschutzaggregat geliefert – für Fabriken, Gewerbestandorte und Rechenzentren, die geräuscharne Dauer- und Notstromversorgung ohne separaten Maschinenraum benötigen.",
+      "features": [
+        "Weichai 6M33D725E310 Sechszylinder-Turbomotor, 1500 U/min, 50 Hz, dreiphasig",
+        "Dauerleistung 600 kW, 400/230 V",
+        "Schallgedämmter Aufbau mit abschließbaren Wartungstüren für Außenaufstellung",
+        "Bürstenloser selbsterregter Generator mit AVR",
+        "Digitaler Controller mit Elektrostart, Montage im Werk Yangzhou"
+      ]
     }
   },
   "cookie": {

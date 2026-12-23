@@ -2023,6 +2023,17 @@
         "Kontroler digital dengan start elektrik dan pemantauan",
         "Rangka berat dengan dudukan anti getaran, perakitan di pabrik Yangzhou"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600 kW Genset diesel senyap",
+      "description": "Genset diesel senyap Weichai 600 kW dirakit di pabrik Yangzhou kami, dikirim sebagai paket kedap suara lengkap untuk pabrik, lokasi komersial dan fasilitas data yang membutuhkan daya utama dan cadangan rendah kebisingan tanpa ruang mesin terpisah.",
+      "features": [
+        "Mesin Weichai 6M33D725E310 enam silinder turbocharged, 1500 rpm, 50Hz, 3 fasa",
+        "Daya utama 600 kW, 400/230V",
+        "Kabinet kedap suara dengan pintu servis berkunci untuk pemasangan luar ruangan",
+        "Alternator tanpa sikat self-excited dengan AVR",
+        "Kontrol digital dengan starter elektrik, rakitan pabrik Yangzhou"
+      ]
     }
   },
   "cookie": {

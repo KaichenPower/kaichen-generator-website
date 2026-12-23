@@ -1994,6 +1994,17 @@
         "Digital controller with electric start and monitoring",
         "Heavy-duty skid frame with anti-vibration mounts, Yangzhou factory assembly"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600kW Silent Diesel Generator",
+      "description": "Weichai 600 kW silent diesel generator set assembled at our Yangzhou factory, supplied as a complete soundproof package for plants, commercial sites and data facilities that need low-noise prime and standby power without a separate machine room.",
+      "features": [
+        "Weichai 6M33D725E310 six-cylinder turbocharged engine, 1500 rpm, 50Hz, 3-phase",
+        "600 kW prime power, 400/230V",
+        "Soundproof canopy with lockable service doors for outdoor installation",
+        "Brushless self-excited alternator with AVR",
+        "Digital controller with electric start, Yangzhou factory assembly"
+      ]
     }
   },
   "aboutExtended": {

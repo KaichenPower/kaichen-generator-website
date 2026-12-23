@@ -2023,6 +2023,17 @@
         "Contrôleur numérique avec démarrage électrique et surveillance",
         "Châssis lourd avec supports antivibratoires, assemblage à l'usine de Yangzhou"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600 kW Groupe diesel silencieux",
+      "description": "Groupe diesel silencieux Weichai de 600 kW assemblé dans notre usine de Yangzhou, livré en ensemble insonorisé complet pour usines, sites commerciaux et centres de données nécessitant une alimentation principale et de secours peu bruyante sans local technique séparé.",
+      "features": [
+        "Moteur Weichai 6M33D725E310 six cylindres turbocompressé, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 600 kW, 400/230 V",
+        "Capot insonorisé avec portes de service verrouillables pour installation extérieure",
+        "Alternateur sans balais auto-excité avec AVR",
+        "Contrôleur numérique avec démarrage électrique, assemblage usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

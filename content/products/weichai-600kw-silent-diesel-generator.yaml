@@ -1,0 +1,25 @@
+source: knowledge_base
+name: Weichai 600kW Silent Diesel Generator
+image: /images/products/weichai-600kw-silent.png
+brand: Weichai
+powerKVA: 750
+type: silent
+category: silent-canopy
+description: Weichai 600 kW silent diesel generator set assembled at our Yangzhou factory, supplied as a complete soundproof package for plants, commercial sites and data facilities that need low-noise prime and standby power without a separate machine room.
+features:
+  - Weichai 6M33D725E310 six-cylinder turbocharged engine, 1500 rpm, 50Hz, 3-phase
+  - 600 kW prime power, 400/230V
+  - Soundproof canopy with lockable service doors for outdoor installation
+  - Brushless self-excited alternator with AVR
+  - Digital controller with electric start, Yangzhou factory assembly
+specs:
+  Prime power: 600 kW / 750 kVA
+  Standby power: 660 kW / 825 kVA
+  Engine: Weichai 6M33D725E310 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 72–78 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

@@ -2023,6 +2023,17 @@
         "Controlador digital com partida elétrica e monitoramento",
         "Chassi reforçado com suportes antivibração, montagem na fábrica de Yangzhou"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600 kW Gerador diesel silenciado",
+      "description": "Grupo gerador diesel silenciado Weichai de 600 kW montado em nossa fábrica de Yangzhou, fornecido como conjunto insonorizado completo para fábricas, instalações comerciais e centros de dados que precisam de potência principal e de reserva com baixo ruído, sem sala de máquinas separada.",
+      "features": [
+        "Motor Weichai 6M33D725E310 de seis cilindros turboalimentado, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 600 kW, 400/230 V",
+        "Carenagem insonorizada com portas de serviço com fecho para instalação externa",
+        "Alternador sem escovas autoexcitado com AVR",
+        "Controlador digital com partida elétrica, montagem na fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

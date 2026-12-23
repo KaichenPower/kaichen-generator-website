@@ -2023,6 +2023,17 @@
         "Bộ điều khiển kỹ thuật số khởi động điện và giám sát",
         "Khung gầm chịu lực với giá đỡ chống rung, lắp ráp tại nhà máy Yangzhou"
       ]
+    },
+    "weichai-600kw-silent-diesel-generator": {
+      "name": "Weichai 600 kW Máy phát diesel chống ồn",
+      "description": "Tổ máy phát diesel chống ồn Weichai 600 kW lắp ráp tại nhà máy Yangzhou, cung cấp dưới dạng bộ vỏ cách âm hoàn chỉnh cho nhà xưởng, cơ sở thương mại và trung tâm dữ liệu cần nguồn điện chính và dự phòng ít ồn mà không cần phòng máy riêng.",
+      "features": [
+        "Động cơ Weichai 6M33D725E310 sáu xy-lanh tăng áp, 1500 vòng/phút, 50Hz, 3 pha",
+        "Công suất chính 600 kW, 400/230V",
+        "Vỏ cách âm có cửa bảo trì khóa được để lắp đặt ngoài trời",
+        "Máy phát không chổi than tự kích thích kèm AVR",
+        "Bộ điều khiển số khởi động điện, lắp ráp nhà máy Yangzhou"
+      ]
     }
   },
   "cookie": {
