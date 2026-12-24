@@ -206,6 +206,14 @@
       "post": "content/blog/standby-generator-long-idle-storage-return-to-service.md",
       "published_on": "2026-12-22",
       "brand": "Volvo"
+    },
+    {
+      "source": "Mitsubishi 500kW silent.jpg",
+      "sourceNode": "UMMxwVt7kiNtj7kMBC5cmfa46ae",
+      "copied_to": "public/images/blog/generator-vibration-and-noise-diagnosis.jpg",
+      "post": "content/blog/generator-vibration-and-noise-diagnosis.md",
+      "published_on": "2026-12-24",
+      "brand": "Mitsubishi"
     }
   ]
 }
