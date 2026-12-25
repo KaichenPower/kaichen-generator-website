@@ -2034,6 +2034,18 @@
         "Alternador sem escovas autoexcitado com AVR",
         "Controlador digital com partida elétrica, montagem na fábrica de Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Gerador diesel silenciado",
+      "description": "Grupo gerador diesel silenciado Shangchai de 500 kW, montado na nossa fábrica em Yangzhou sobre o motor de seis cilindros SC27G830D2 e acoplado a um alternador sem escovas com AVR. A cabine mantém o ruído numa faixa adequada a galpões industriais, armazéns, hotéis e conjuntos residenciais onde o grupo fica próximo de edifícios ocupados, e o chassi de patins dispensa laje de concreto.",
+      "features": [
+        "Motor Shangchai SC27G830D2 de seis cilindros turboalimentado com pós-arrefecimento, 1500 rpm, 50 Hz",
+        "Potência primária de 500 kW em 400/230 V, 625 kVA, fator de potência 0,8",
+        "Cabine acústica com portas de serviço de dobradiça, trava com chave e pontos externos de abastecimento e dreno",
+        "Alternador sem escovas autoexcitado com regulador automático de tensão",
+        "Controlador digital com partida elétrica, bornes de partida remota e saídas de alarme",
+        "Chassi de patins reforçado com apoios antivibração, montado na nossa fábrica em Yangzhou"
+      ]
     }
   },
   "cookie": {

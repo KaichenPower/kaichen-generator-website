@@ -2005,6 +2005,18 @@
         "Brushless self-excited alternator with AVR",
         "Digital controller with electric start, Yangzhou factory assembly"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500kW Silent Diesel Generator",
+      "description": "Shangchai 500 kW soundproof diesel generator set assembled at our Yangzhou factory, built on the SC27G830D2 six-cylinder engine and matched to a brushless alternator with AVR. The canopy keeps operating noise inside a range that suits plants, warehouses, hotels and residential estates where the set sits close to occupied buildings, and the baseframe skid carries the set without a poured concrete plinth.",
+      "features": [
+        "Shangchai SC27G830D2 inline-six turbocharged and aftercooled engine, 1500 rpm, 50Hz",
+        "500 kW prime power at 400/230V, 625 kVA, 0.8 power factor",
+        "Soundproof canopy with hinged service doors, lockable latches and external fill and drain points",
+        "Brushless self-excited alternator with automatic voltage regulator",
+        "Digital controller with electric start, remote start terminals and alarm outputs",
+        "Heavy-duty skid baseframe with anti-vibration mounts, assembled at our Yangzhou factory"
+      ]
     }
   },
   "aboutExtended": {

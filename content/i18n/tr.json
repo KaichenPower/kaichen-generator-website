@@ -2034,6 +2034,18 @@
         "AVR özellikli fırçasız kendinden uyarmalı alternatör",
         "Elektrik marşlı dijital kontrol cihazı, Yangzhou fabrikası montajı"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Sessiz dizel jeneratör",
+      "description": "Yangzhou fabrikamızda SC27G830D2 altı silindirli motor üzerine monte edilen ve AVR'li fırçasız alternatörle eşleştirilen 500 kW sessiz Shangchai dizel jeneratör grubu. Kabin, jeneratörün kullanılan binalara yakın durduğu fabrikalar, depolar, oteller ve konut siteleri için uygun gürültü aralığını korur; kızak şasesi beton temel gerektirmez.",
+      "features": [
+        "Shangchai SC27G830D2 altı silindirli turboşarjlı ve ara soğutmalı motor, 1500 d/dk, 50 Hz",
+        "400/230 V'ta 500 kW sürekli güç, 625 kVA, 0,8 güç faktörü",
+        "Menteşeli servis kapıları, kilitlenebilir mandallar ve dış dolum ve boşaltma noktaları olan ses yalıtımlı kabin",
+        "Otomatik gerilim regülatörlü fırçasız kendinden ikazlı alternatör",
+        "Elektrikli marş, uzaktan çalıştırma klemensleri ve alarm çıkışları olan dijital kontrol cihazı",
+        "Titreşim önleyici takozlu güçlendirilmiş kızak şasesi, Yangzhou fabrikamızda montaj"
+      ]
     }
   },
   "cookie": {

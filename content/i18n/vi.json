@@ -2034,6 +2034,18 @@
         "Máy phát không chổi than tự kích thích kèm AVR",
         "Bộ điều khiển số khởi động điện, lắp ráp nhà máy Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Máy phát diesel chống ồn",
+      "description": "Tổ máy phát diesel cách âm Shangchai 500 kW, lắp ráp tại nhà máy của chúng tôi ở Dương Châu trên động cơ sáu xy-lanh SC27G830D2 và ghép với máy phát không chổi than có AVR. Vỏ cách âm giữ độ ồn trong khoảng phù hợp cho xưởng sản xuất, kho bãi, khách sạn và khu dân cư nơi tổ máy đặt gần các công trình có người sử dụng, còn khung đế dạng trượt giúp không cần đổ bệ bê tông.",
+      "features": [
+        "Động cơ Shangchai SC27G830D2 sáu xy-lanh tăng áp có làm mát khí nạp, 1500 vòng/phút, 50 Hz",
+        "Công suất liên tục 500 kW ở 400/230 V, 625 kVA, hệ số công suất 0,8",
+        "Vỏ cách âm có cửa bảo dưỡng mở bản lề, chốt khóa và điểm nạp và xả nhiên liệu bên ngoài",
+        "Máy phát không chổi than tự kích từ với bộ điều chỉnh điện áp tự động",
+        "Bộ điều khiển kỹ thuật số có khởi động điện, đầu cực khởi động từ xa và đầu ra cảnh báo",
+        "Khung đế dạng trượt gia cường với gối chống rung, lắp ráp tại nhà máy của chúng tôi ở Dương Châu"
+      ]
     }
   },
   "cookie": {

@@ -2034,6 +2034,18 @@
         "Alternator tanpa sikat self-excited dengan AVR",
         "Kontrol digital dengan starter elektrik, rakitan pabrik Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Genset diesel senyap",
+      "description": "Genset diesel kedap suara Shangchai 500 kW, dirakit di pabrik kami di Yangzhou dengan mesin enam silinder SC27G830D2 dan dipasangkan alternator tanpa sikat ber-AVR. Kanopi menahan kebisingan pada rentang yang cocok untuk pabrik, gudang, hotel dan perumahan tempat genset berdiri dekat bangunan yang dihuni, sedangkan rangka skid menghilangkan kebutuhan pondasi beton.",
+      "features": [
+        "Mesin Shangchai SC27G830D2 enam silinder turbocharged dengan pendingin intercooler, 1500 rpm, 50 Hz",
+        "Daya primer 500 kW pada 400/230 V, 625 kVA, faktor daya 0,8",
+        "Kanopi kedap suara dengan pintu servis berengsel, kait dapat dikunci serta titik pengisian dan pengurasan luar",
+        "Alternator tanpa sikat eksitasi sendiri dengan regulator tegangan otomatis",
+        "Pengontrol digital dengan starter elektrik, terminal start jarak jauh dan keluaran alarm",
+        "Rangka skid diperkuat dengan dudukan anti-getar, dirakit di pabrik kami di Yangzhou"
+      ]
     }
   },
   "cookie": {

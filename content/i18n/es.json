@@ -2034,6 +2034,18 @@
         "Alternador sin escobillas autoexcitado con AVR",
         "Controlador digital con arranque eléctrico, ensamblaje en fábrica de Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Generador diésel silencioso",
+      "description": "Grupo electrógeno diésel insonorizado Shangchai de 500 kW, montado en nuestra fábrica de Yangzhou sobre el motor de seis cilindros SC27G830D2 y acoplado a un alternador sin escobillas con AVR. La cabina mantiene el ruido dentro de un rango apto para naves industriales, almacenes, hoteles y urbanizaciones donde el equipo queda cerca de edificios habitados, y el bastidor de patines permite instalarlo sin losa de hormigón.",
+      "features": [
+        "Motor Shangchai SC27G830D2 de seis cilindros turboalimentado y posenfriado, 1500 rpm, 50 Hz",
+        "Potencia primaria de 500 kW a 400/230 V, 625 kVA, factor de potencia 0,8",
+        "Cabina insonorizada con puertas de servicio batientes, cierres con llave y puntos externos de llenado y vaciado",
+        "Alternador sin escobillas autoexcitado con regulador automático de tensión",
+        "Controlador digital con arranque eléctrico, bornes de arranque remoto y salidas de alarma",
+        "Bastidor de patines reforzado con soportes antivibratorios, montado en nuestra fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

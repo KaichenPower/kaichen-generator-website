@@ -2034,6 +2034,18 @@
         "Alternateur sans balais auto-excité avec AVR",
         "Contrôleur numérique avec démarrage électrique, assemblage usine de Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Groupe diesel silencieux",
+      "description": "Groupe électrogène diesel insonorisé Shangchai de 500 kW, assemblé dans notre usine de Yangzhou sur le moteur six cylindres SC27G830D2 et associé à un alternateur sans balais avec AVR. Le capotage maintient le bruit dans une plage adaptée aux ateliers, entrepôts, hôtels et ensembles résidentiels où le groupe se trouve à proximité de bâtiments occupés, et le châssis patins évite la dalle de béton.",
+      "features": [
+        "Moteur Shangchai SC27G830D2 six cylindres turbocompressé et refroidi par air de suralimentation, 1500 tr/min, 50 Hz",
+        "Puissance principale de 500 kW en 400/230 V, 625 kVA, facteur de puissance 0,8",
+        "Capotage insonorisant avec portes de service battantes, loquets verrouillables et points de remplissage et de vidange extérieurs",
+        "Alternateur sans balais auto-excité avec régulateur automatique de tension",
+        "Contrôleur numérique avec démarrage électrique, bornes de démarrage à distance et sorties d'alarme",
+        "Châssis patins renforcé avec supports antivibratoires, assemblé dans notre usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

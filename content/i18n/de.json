@@ -2034,6 +2034,18 @@
         "Bürstenloser selbsterregter Generator mit AVR",
         "Digitaler Controller mit Elektrostart, Montage im Werk Yangzhou"
       ]
+    },
+    "shangchai-500kw-silent-diesel-generator": {
+      "name": "Shangchai 500 kW Schallgedämmter Dieselgenerator",
+      "description": "Schallgedämmtes Shangchai-Dieselaggregat mit 500 kW, montiert in unserem Werk in Yangzhou auf dem Sechszylindermotor SC27G830D2 und kombiniert mit einem bürstenlosen Generator mit AVR. Der Aufbau hält den Geräuschpegel in einem Bereich, der für Werkhallen, Lager, Hotels und Wohnanlagen geeignet ist, in denen das Aggregat nahe an genutzten Gebäuden steht; der Kufenrahmen macht ein Betonfundament entbehrlich.",
+      "features": [
+        "Shangchai SC27G830D2 Sechszylinder-Turbomotor mit Ladeluftkühlung, 1500 U/min, 50 Hz",
+        "Dauerleistung 500 kW bei 400/230 V, 625 kVA, Leistungsfaktor 0,8",
+        "Schallgedämmter Aufbau mit aufschwenkbaren Wartungstüren, abschließbaren Verschlüssen sowie außenliegenden Füll- und Ablassanschlüssen",
+        "Bürstenloser selbsterregter Generator mit automatischem Spannungsregler",
+        "Digitaler Controller mit Elektrostart, Klemmen für Fernstart und Alarmausgängen",
+        "Verstärkter Kufenrahmen mit Schwingungsdämpfern, montiert in unserem Werk in Yangzhou"
+      ]
     }
   },
   "cookie": {

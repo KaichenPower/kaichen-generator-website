@@ -1,0 +1,26 @@
+source: knowledge_base
+name: Shangchai 500kW Silent Diesel Generator
+image: /images/products/shangchai-500kw-silent.png
+brand: Shangchai
+powerKVA: 625
+type: silent
+category: silent-canopy
+description: Shangchai 500 kW soundproof diesel generator set assembled at our Yangzhou factory, built on the SC27G830D2 six-cylinder engine and matched to a brushless alternator with AVR. The canopy keeps operating noise inside a range that suits plants, warehouses, hotels and residential estates where the set sits close to occupied buildings, and the baseframe skid carries the set without a poured concrete plinth.
+features:
+  - Shangchai SC27G830D2 inline-six turbocharged and aftercooled engine, 1500 rpm, 50Hz
+  - 500 kW prime power at 400/230V, 625 kVA, 0.8 power factor
+  - Soundproof canopy with hinged service doors, lockable latches and external fill and drain points
+  - Brushless self-excited alternator with automatic voltage regulator
+  - Digital controller with electric start, remote start terminals and alarm outputs
+  - Heavy-duty skid baseframe with anti-vibration mounts, assembled at our Yangzhou factory
+specs:
+  Prime power: 500 kW / 625 kVA
+  Standby power: 550 kW / 687.5 kVA
+  Engine: Shangchai SC27G830D2 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 70–75 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts
