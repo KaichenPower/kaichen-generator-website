@@ -214,6 +214,14 @@
       "post": "content/blog/generator-vibration-and-noise-diagnosis.md",
       "published_on": "2026-12-24",
       "brand": "Mitsubishi"
+    },
+    {
+      "source": "Scania 150kW standard.jpg",
+      "sourceNode": "K4XYwbZnKiA55kkxMQNcDQBh6ng",
+      "copied_to": "public/images/blog/generator-voltage-fluctuation.jpg",
+      "post": "content/blog/generator-voltage-fluctuation-under-load.md",
+      "published_on": "2026-12-26",
+      "brand": "Scania"
     }
   ]
 }
