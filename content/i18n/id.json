@@ -2046,6 +2046,18 @@
         "Pengontrol digital dengan starter elektrik, terminal start jarak jauh dan keluaran alarm",
         "Rangka skid diperkuat dengan dudukan anti-getar, dirakit di pabrik kami di Yangzhou"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Genset diesel Cummins 550 kW tipe terbuka",
+      "description": "Genset diesel Cummins 550 kW tipe terbuka, dirakit di pabrik kami di Yangzhou dengan mesin KTA19-G9A. Dimensi dipilih untuk pabrik, tambang batu, dan armada sewa yang memasok beban motor start langsung dan membutuhkan cadangan di atas unit 500 kW tanpa beralih ke rangka dua bantalan.",
+      "features": [
+        "Mesin Cummins KTA19-G9A enam silinder turbocharged dengan pendingin intercooler, 1500 rpm, 50 Hz, tiga fasa",
+        "Daya utama 550 kW pada 400/230 V, 687,5 kVA, faktor daya 0,8",
+        "Alternator tanpa sikat berpenguatan sendiri dengan regulator tegangan otomatis, kopling langsung satu bantalan",
+        "Kontroler digital dengan start elektrik, terminal start jarak jauh, dan alarm mati mesin",
+        "Konfigurasi terbuka di atas rangka untuk ruang mesin dalam gedung, dengan radiator, peredam suara knalpot, dan filter udara terpasang",
+        "Rangka baja diperkuat dengan dudukan anti-getaran dan bukaan untuk forklift, dirakit di pabrik kami di Yangzhou"
+      ]
     }
   },
   "cookie": {

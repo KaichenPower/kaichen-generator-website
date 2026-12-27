@@ -2046,6 +2046,18 @@
         "Controlador digital con arranque eléctrico, bornes de arranque remoto y salidas de alarma",
         "Bastidor de patines reforzado con soportes antivibratorios, montado en nuestra fábrica de Yangzhou"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Generador diésel Cummins 550 kW tipo abierto",
+      "description": "Grupo electrógeno diésel Cummins de 550 kW en configuración abierta, montado en nuestra fábrica de Yangzhou sobre el motor KTA19-G9A. Está dimensionado para plantas industriales, canteras y flotas de alquiler que alimentan cargas con arranque directo de motores y necesitan margen por encima de un equipo de 500 kW sin pasar a un bastidor de dos cojinetes.",
+      "features": [
+        "Motor Cummins KTA19-G9A de seis cilindros turboalimentado y posenfriado, 1500 rpm, 50 Hz, trifásico",
+        "Potencia nominal 550 kW a 400/230 V, 687,5 kVA, factor de potencia 0,8",
+        "Alternador sin escobillas autoexcitado con regulador automático de tensión, acople directo de un cojinete",
+        "Controlador digital con arranque eléctrico, bornes de arranque remoto y alarmas de parada",
+        "Configuración abierta sobre bancada para salas de máquinas interiores, con radiador, silenciador de escape y filtro de aire montados",
+        "Bastidor de acero reforzado con soportes antivibratorios y aberturas para carretilla elevadora, montado en nuestra fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

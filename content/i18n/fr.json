@@ -2046,6 +2046,18 @@
         "Contrôleur numérique avec démarrage électrique, bornes de démarrage à distance et sorties d'alarme",
         "Châssis patins renforcé avec supports antivibratoires, assemblé dans notre usine de Yangzhou"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Groupe diesel Cummins 550 kW version ouverte",
+      "description": "Groupe électrogène diesel Cummins de 550 kW en version ouverte, assemblé dans notre usine de Yangzhou sur le moteur KTA19-G9A. Il est dimensionné pour les usines, carrières et parcs de location qui alimentent des charges à démarrage direct de moteurs et ont besoin d'une réserve au-delà d'un groupe de 500 kW sans passer à un châssis à deux paliers.",
+      "features": [
+        "Moteur Cummins KTA19-G9A six cylindres turbocompressé et refroidi par air de suralimentation, 1500 tr/min, 50 Hz, triphasé",
+        "Puissance principale 550 kW à 400/230 V, 687,5 kVA, facteur de puissance 0,8",
+        "Alternateur sans balais auto-excité avec régulateur automatique de tension, accouplement direct à un palier",
+        "Armoire de commande numérique avec démarrage électrique, bornes de démarrage à distance et alarmes d'arrêt",
+        "Configuration ouverte sur châssis pour salles des machines intérieures, avec radiateur, silencieux d'échappement et filtre à air montés",
+        "Châssis en acier renforcé avec supports antivibratiles et ouvertures pour chariot élévateur, assemblé dans notre usine de Yangzhou"
+      ]
     }
   },
   "cookie": {

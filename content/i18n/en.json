@@ -2017,6 +2017,18 @@
         "Digital controller with electric start, remote start terminals and alarm outputs",
         "Heavy-duty skid baseframe with anti-vibration mounts, assembled at our Yangzhou factory"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Cummins 550kW Open Diesel Generator",
+      "description": "Cummins 550 kW open diesel generator set assembled at our Yangzhou factory on the KTA19-G9A engine, sized for plants, mining and quarry sites, and rental fleets that run heavy motor loads and need headroom above a standard 500 kW set without stepping up to a two-bearing frame.",
+      "features": [
+        "Cummins KTA19-G9A six-cylinder turbocharged and aftercooled engine, 1500 rpm, 50Hz, 3-phase",
+        "550 kW prime power at 400/230V, 687.5 kVA, 0.8 power factor",
+        "Brushless self-excited alternator with automatic voltage regulator, single-bearing close coupling",
+        "Digital controller with electric start, remote start terminals and shutdown alarms",
+        "Open skid configuration for indoor machine rooms, with radiator, exhaust silencer and air cleaner fitted",
+        "Heavy-duty steel baseframe with anti-vibration mounts and fork-lift openings, assembled at our Yangzhou factory"
+      ]
     }
   },
   "aboutExtended": {

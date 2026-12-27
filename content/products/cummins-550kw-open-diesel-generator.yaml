@@ -1,0 +1,26 @@
+source: knowledge_base
+name: Cummins 550kW Open Diesel Generator
+image: /images/products/cummins-550kw-open.jpg
+brand: Cummins
+powerKVA: 687.5
+type: open
+category: cummins
+description: Cummins 550 kW open diesel generator set assembled at our Yangzhou factory on the KTA19-G9A engine, sized for plants, mining and quarry sites, and rental fleets that run heavy motor loads and need headroom above a standard 500 kW set without stepping up to a two-bearing frame.
+features:
+  - Cummins KTA19-G9A six-cylinder turbocharged and aftercooled engine, 1500 rpm, 50Hz, 3-phase
+  - 550 kW prime power at 400/230V, 687.5 kVA, 0.8 power factor
+  - Brushless self-excited alternator with automatic voltage regulator, single-bearing close coupling
+  - Digital controller with electric start, remote start terminals and shutdown alarms
+  - Open skid configuration for indoor machine rooms, with radiator, exhaust silencer and air cleaner fitted
+  - Heavy-duty steel baseframe with anti-vibration mounts and fork-lift openings, assembled at our Yangzhou factory
+specs:
+  Prime power: 550 kW / 687.5 kVA
+  Standby power: 605 kW / 756.3 kVA
+  Engine: Cummins KTA19-G9A series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

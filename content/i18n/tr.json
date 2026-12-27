@@ -2046,6 +2046,18 @@
         "Elektrikli marş, uzaktan çalıştırma klemensleri ve alarm çıkışları olan dijital kontrol cihazı",
         "Titreşim önleyici takozlu güçlendirilmiş kızak şasesi, Yangzhou fabrikamızda montaj"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Cummins 550 kW Açık tip dizel jeneratör",
+      "description": "Yangzhou fabrikamızda KTA19-G9A motoru üzerine monte edilen 550 kW açık tip Cummins dizel jeneratör grubu. Doğrudan yolvermeli motor yüklerini besleyen ve 500 kW'lık bir gruptan iki yataklı şasiye geçmeden daha fazla pay isteyen fabrikalar, taş ocakları ve kiralama filoları için boyutlandırıldı.",
+      "features": [
+        "Cummins KTA19-G9A altı silindirli turboşarjlı ve ara soğutmalı motor, 1500 d/dk, 50 Hz, üç fazlı",
+        "400/230 V'ta 550 kW sürekli güç, 687,5 kVA, 0,8 güç faktörü",
+        "Otomatik gerilim regülatörlü fırçasız kendinden uyarmalı alternatör, tek yataklı doğrudan kuplaj",
+        "Elektrikli yolverme, uzaktan yolverme klemensleri ve durdurma alarmlarıyla dijital kontrol paneli",
+        "İç mekân makine daireleri için açık şasi düzeni; radyatör, egzoz susturucusu ve hava filtresi takılı",
+        "Titreşim önleyici takozlar ve forklift açıklıkları bulunan ağır hizmet çelik şasi, Yangzhou fabrikamızda montaj"
+      ]
     }
   },
   "cookie": {

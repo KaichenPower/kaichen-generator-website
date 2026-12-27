@@ -2046,6 +2046,18 @@
         "Bộ điều khiển kỹ thuật số có khởi động điện, đầu cực khởi động từ xa và đầu ra cảnh báo",
         "Khung đế dạng trượt gia cường với gối chống rung, lắp ráp tại nhà máy của chúng tôi ở Dương Châu"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Máy phát diesel Cummins 550 kW kiểu hở",
+      "description": "Tổ máy phát diesel Cummins 550 kW kiểu hở, lắp ráp tại nhà máy của chúng tôi ở Dương Châu trên động cơ KTA19-G9A. Máy được chọn công suất cho nhà máy, mỏ đá và đội xe cho thuê vận hành tải động cơ khởi động trực tiếp, cần dư công suất so với tổ 500 kW mà không phải chuyển sang khung hai gối đỡ.",
+      "features": [
+        "Động cơ Cummins KTA19-G9A sáu xy-lanh tăng áp có làm mát khí nạp, 1500 vòng/phút, 50 Hz, ba pha",
+        "Công suất chính 550 kW tại 400/230 V, 687,5 kVA, hệ số công suất 0,8",
+        "Máy phát không chổi than tự kích từ có bộ điều chỉnh điện áp tự động, khớp nối trực tiếp một gối đỡ",
+        "Bộ điều khiển số với khởi động điện, đầu cực khởi động từ xa và cảnh báo dừng máy",
+        "Kết cấu hở trên khung cho phòng máy trong nhà, kèm két nước, bộ giảm thanh ống xả và lọc gió đã lắp",
+        "Khung thép gia cường có chân chống rung và lỗ càng nâng xe nâng, lắp ráp tại nhà máy của chúng tôi ở Dương Châu"
+      ]
     }
   },
   "cookie": {

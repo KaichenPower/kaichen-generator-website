@@ -2046,6 +2046,18 @@
         "Digitaler Controller mit Elektrostart, Klemmen für Fernstart und Alarmausgängen",
         "Verstärkter Kufenrahmen mit Schwingungsdämpfern, montiert in unserem Werk in Yangzhou"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Cummins 550 kW Dieselgenerator, offene Ausführung",
+      "description": "Offenes Cummins-Dieselaggregat mit 550 kW, montiert in unserem Werk in Yangzhou auf dem Motor KTA19-G9A. Ausgelegt für Industrieanlagen, Steinbrüche und Vermietflotten, die Motoren mit Direktanlauf versorgen und Reserve oberhalb eines 500-kW-Aggregats benötigen, ohne auf einen zweifach gelagerten Rahmen zu wechseln.",
+      "features": [
+        "Cummins KTA19-G9A Sechszylinder-Turbomotor mit Ladeluftkühlung, 1500 U/min, 50 Hz, dreiphasig",
+        "Dauerleistung 550 kW bei 400/230 V, 687,5 kVA, Leistungsfaktor 0,8",
+        "Bürstenloser selbsterregter Generator mit automatischem Spannungsregler, Direktkupplung mit einem Lager",
+        "Digitale Steuerung mit Elektrostart, Klemmen für Fernstart und Abschaltautomatik",
+        "Offene Rahmenbauweise für innenliegende Maschinenräume, mit montiertem Kühler, Abgas-Schalldämpfer und Luftfilter",
+        "Verstärkter Stahlrahmen mit Schwingungsdämpfern und Staplertaschen, montiert in unserem Werk in Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -2046,6 +2046,18 @@
         "Controlador digital com partida elétrica, bornes de partida remota e saídas de alarme",
         "Chassi de patins reforçado com apoios antivibração, montado na nossa fábrica em Yangzhou"
       ]
+    },
+    "cummins-550kw-open-diesel-generator": {
+      "name": "Gerador diesel Cummins 550 kW tipo aberto",
+      "description": "Grupo gerador diesel Cummins de 550 kW em configuração aberta, montado na nossa fábrica em Yangzhou sobre o motor KTA19-G9A. Dimensionado para fábricas, pedreiras e frotas de aluguel que alimentam cargas com partida direta de motores e precisam de folga acima de um conjunto de 500 kW sem subir para um chassi de dois mancais.",
+      "features": [
+        "Motor Cummins KTA19-G9A de seis cilindros turboalimentado com pós-arrefecimento, 1500 rpm, 50 Hz, trifásico",
+        "Potência principal 550 kW em 400/230 V, 687,5 kVA, fator de potência 0,8",
+        "Alternador sem escovas autoexcitado com regulador automático de tensão, acoplamento direto de um mancal",
+        "Controlador digital com partida elétrica, bornes de partida remota e alarmes de desligamento",
+        "Configuração aberta sobre base para salas de máquinas internas, com radiador, silenciador de escape e filtro de ar instalados",
+        "Base de aço reforçada com apoios antivibratórios e aberturas para empilhadeira, montada na nossa fábrica em Yangzhou"
+      ]
     }
   },
   "cookie": {
