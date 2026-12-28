@@ -222,6 +222,14 @@
       "post": "content/blog/generator-voltage-fluctuation-under-load.md",
       "published_on": "2026-12-26",
       "brand": "Scania"
+    },
+    {
+      "source": "Shangchai 250kW silent.jpg",
+      "sourceNode": "XoYuwvXpTigMtDkXtM4cG43H66g",
+      "copied_to": "public/images/blog/diesel-generator-fuel-consumption-rising.jpg",
+      "post": "content/blog/diesel-generator-fuel-consumption-rising.md",
+      "published_on": "2026-12-28",
+      "brand": "Shangchai"
     }
   ]
 }
