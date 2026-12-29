@@ -1,0 +1,26 @@
+source: knowledge_base
+name: Perkins 1000kW Open Diesel Generator
+image: /images/products/perkins-1000kw-open.png
+brand: Perkins
+powerKVA: 1250
+type: open
+category: other-oem
+description: Perkins 1000 kW open diesel generator set built on the 4012-46TWG2A engine at our Yangzhou factory, aimed at plants, mining and marine-support sites where a 1 MW class machine has to carry continuous production load and still leave standby headroom for motor starting.
+features:
+  - Perkins 4012-46TWG2A twelve-cylinder turbocharged and aftercooled engine, 1500 rpm, 50Hz, 3-phase
+  - 1000 kW prime power at 400/230V, 1250 kVA at 0.8 power factor
+  - Brushless alternator with automatic voltage regulator, close-coupled single-bearing arrangement
+  - Digital controller with electric start, remote start terminals and shutdown protection
+  - Open skid layout engineered for machine rooms, with radiator, exhaust silencer, air cleaner and battery set fitted
+  - Heavy-duty steel baseframe with anti-vibration mounts and forklift pockets, assembled and load-tested at our Yangzhou factory
+specs:
+  Prime power: 1000 kW / 1250 kVA
+  Standby power: 1100 kW / 1375 kVA
+  Engine: Perkins 4012-46TWG2A series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Noise level: 102 dB(A) at 7m
+  Frame: Heavy-duty skid with anti-vibration mounts

@@ -2058,6 +2058,18 @@
         "Konfigurasi terbuka di atas rangka untuk ruang mesin dalam gedung, dengan radiator, peredam suara knalpot, dan filter udara terpasang",
         "Rangka baja diperkuat dengan dudukan anti-getaran dan bukaan untuk forklift, dirakit di pabrik kami di Yangzhou"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Genset diesel Perkins 1000 kW tipe terbuka",
+      "description": "Genset diesel Perkins 1000 kW yang dipasang pada mesin 4012-46TWG2A di pabrik kami di Yangzhou, ditujukan untuk pabrik, tambang, dan basis pendukung lepas pantai yang membutuhkan mesin kelas 1 MW untuk menanggung beban produksi terus-menerus sekaligus menyisakan cadangan untuk start motor.",
+      "features": [
+        "Mesin Perkins 4012-46TWG2A dua belas silinder turbocharger dengan pendingin udara isap, 1500 rpm, 50 Hz, 3 fasa",
+        "Daya primer 1000 kW pada 400/230 V, 1250 kVA dengan faktor daya 0,8",
+        "Alternator tanpa sikat dengan pengatur tegangan otomatis, kopling satu bantalan yang ringkas",
+        "Panel kontrol digital dengan start elektrik, terminal start jarak jauh, dan proteksi mati mesin",
+        "Konfigurasi rangka terbuka untuk ruang mesin, lengkap dengan radiator, peredam knalpot, filter udara, dan set aki",
+        "Rangka baja tugas berat dengan dudukan anti-getaran dan lubang forklift, dirakit dan diuji beban di pabrik kami di Yangzhou"
+      ]
     }
   },
   "cookie": {

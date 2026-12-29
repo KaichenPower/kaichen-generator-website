@@ -2058,6 +2058,18 @@
         "Configuração aberta sobre base para salas de máquinas internas, com radiador, silenciador de escape e filtro de ar instalados",
         "Base de aço reforçada com apoios antivibratórios e aberturas para empilhadeira, montada na nossa fábrica em Yangzhou"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Gerador diesel Perkins 1000 kW tipo aberto",
+      "description": "Grupo gerador diesel Perkins de 1000 kW montado no motor 4012-46TWG2A em nossa fábrica de Yangzhou, voltado para indústrias, mineração e bases de apoio marítimo em que uma máquina da classe de 1 MW precisa sustentar a carga de produção contínua e ainda manter reserva para a partida de motores.",
+      "features": [
+        "Motor Perkins 4012-46TWG2A de doze cilindros, turboalimentado e com pós-arrefecimento, 1500 rpm, 50 Hz, trifásico",
+        "1000 kW de potência primária em 400/230 V, 1250 kVA com fator de potência 0,8",
+        "Alternador sem escovas com regulador automático de tensão, acoplamento compacto de um mancal",
+        "Controlador digital com partida elétrica, bornes de partida remota e proteção por desligamento",
+        "Configuração aberta sobre base para salas de máquinas, com radiador, silencioso de escape, filtro de ar e bateria instalados",
+        "Chassi de aço reforçado com coxins antivibração e bolsos para empilhadeira, montado e testado com carga em nossa fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

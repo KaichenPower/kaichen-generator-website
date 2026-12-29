@@ -2058,6 +2058,18 @@
         "İç mekân makine daireleri için açık şasi düzeni; radyatör, egzoz susturucusu ve hava filtresi takılı",
         "Titreşim önleyici takozlar ve forklift açıklıkları bulunan ağır hizmet çelik şasi, Yangzhou fabrikamızda montaj"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Perkins 1000 kW Açık tip dizel jeneratör",
+      "description": "Yangzhou fabrikamızda 4012-46TWG2A motoru üzerine kurulan Perkins 1000 kW açık tip dizel jeneratör, 1 MW sınıfı bir makinenin sürekli üretim yükünü taşıması ve motor yol verme için yedek marj bırakması gereken fabrikalar, madencilik ve deniz destek sahaları için tasarlandı.",
+      "features": [
+        "Perkins 4012-46TWG2A on iki silindirli turboşarjlı ve ara soğutmalı motor, 1500 dev/dk, 50 Hz, 3 faz",
+        "400/230 V'ta 1000 kW sürekli güç, 0,8 güç faktöründe 1250 kVA",
+        "Otomatik gerilim regülatörlü fırçasız alternatör, kompakt tek yataklı kuplaj",
+        "Elektrikli marş, uzaktan çalıştırma klemensleri ve durdurma koruması olan dijital kontrol paneli",
+        "Makine daireleri için açık şasi düzeni; radyatör, egzoz susturucusu, hava filtresi ve akü takımı monte edilmiş",
+        "Titreşim önleyici takozlar ve forklift cepleri olan ağır hizmet çelik şasi; Yangzhou fabrikamızda monte edilip yük testinden geçirildi"
+      ]
     }
   },
   "cookie": {

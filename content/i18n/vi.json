@@ -2058,6 +2058,18 @@
         "Kết cấu hở trên khung cho phòng máy trong nhà, kèm két nước, bộ giảm thanh ống xả và lọc gió đã lắp",
         "Khung thép gia cường có chân chống rung và lỗ càng nâng xe nâng, lắp ráp tại nhà máy của chúng tôi ở Dương Châu"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Máy phát diesel Perkins 1000 kW kiểu hở",
+      "description": "Tổ máy phát diesel Perkins 1000 kW lắp trên động cơ 4012-46TWG2A tại nhà máy của chúng tôi ở Dương Châu, dành cho nhà máy, mỏ và căn cứ hậu cần hàng hải nơi tổ máy cỡ 1 MW phải gánh tải sản xuất liên tục mà vẫn giữ dự phòng cho việc khởi động động cơ.",
+      "features": [
+        "Động cơ Perkins 4012-46TWG2A 12 xi-lanh tăng áp có làm mát khí nạp, 1500 vòng/phút, 50 Hz, 3 pha",
+        "Công suất liên tục 1000 kW ở 400/230 V, 1250 kVA với hệ số công suất 0,8",
+        "Máy phát không chổi than với bộ điều chỉnh điện áp tự động, khớp nối một gối compact",
+        "Bộ điều khiển số có khởi động điện, đầu cực khởi động từ xa và bảo vệ dừng máy",
+        "Kết cấu khung hở cho phòng máy, kèm két nước, bộ giảm âm ống xả, lọc gió và bộ ắc quy",
+        "Khung thép chịu lực với chân chống rung và lỗ càng nâng, lắp ráp và chạy thử có tải tại nhà máy Dương Châu của chúng tôi"
+      ]
     }
   },
   "cookie": {

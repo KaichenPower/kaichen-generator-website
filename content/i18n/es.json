@@ -2058,6 +2058,18 @@
         "Configuración abierta sobre bancada para salas de máquinas interiores, con radiador, silenciador de escape y filtro de aire montados",
         "Bastidor de acero reforzado con soportes antivibratorios y aberturas para carretilla elevadora, montado en nuestra fábrica de Yangzhou"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Generador diésel Perkins 1000 kW tipo abierto",
+      "description": "Grupo electrógeno diésel Perkins de 1000 kW montado sobre el motor 4012-46TWG2A en nuestra fábrica de Yangzhou, pensado para plantas industriales, minas y bases de apoyo marítimo donde una máquina de clase 1 MW debe sostener la carga de producción continua y aun así dejar margen de reserva para el arranque de motores.",
+      "features": [
+        "Motor Perkins 4012-46TWG2A de doce cilindros, turboalimentado y con posenfriador, 1500 rpm, 50 Hz, trifásico",
+        "1000 kW de potencia primaria a 400/230 V, 1250 kVA con factor de potencia 0,8",
+        "Alternador sin escobillas con regulador automático de tensión, acoplamiento compacto de un cojinete",
+        "Controlador digital con arranque eléctrico, bornes de arranque remoto y protección por parada",
+        "Configuración abierta sobre bancada para salas de máquinas, con radiador, silenciador de escape, filtro de aire y batería instalados",
+        "Bastidor de acero reforzado con antivibratorios y bolsillos para horquilla, montado y probado con carga en nuestra fábrica de Yangzhou"
+      ]
     }
   },
   "cookie": {

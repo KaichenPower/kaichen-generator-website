@@ -2058,6 +2058,18 @@
         "Offene Rahmenbauweise für innenliegende Maschinenräume, mit montiertem Kühler, Abgas-Schalldämpfer und Luftfilter",
         "Verstärkter Stahlrahmen mit Schwingungsdämpfern und Staplertaschen, montiert in unserem Werk in Yangzhou"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Perkins 1000 kW Dieselgenerator, offene Ausführung",
+      "description": "Perkins 1000-kW-Dieselgenerator mit dem Motor 4012-46TWG2A, montiert in unserem Werk in Yangzhou, ausgelegt für Produktionsbetriebe, Bergbau- und Marinezuliefer-Standorte, an denen eine Maschine der 1-MW-Klasse dauerhaft die Produktionslast trägt und für den Motoranlauf trotzdem Reserve übrig bleibt.",
+      "features": [
+        "Perkins 4012-46TWG2A Zwölfzylindermotor mit Turbolader und Ladeluftkühlung, 1500 U/min, 50 Hz, 3-phasig",
+        "1000 kW Dauerleistung bei 400/230 V, 1250 kVA bei Leistungsfaktor 0,8",
+        "Bürstenloser Generator mit automatischem Spannungsregler, eng angeflanschte Einlagerbauweise",
+        "Digitales Steuergerät mit Elektrostart, Klemmen für Fernstart und Abschaltschutz",
+        "Offene Rahmenbauweise für Maschinenräume, mit Kühler, Abgasschalldämpfer, Luftfilter und Batteriesatz ausgestattet",
+        "Schwerer Stahlgrundrahmen mit Schwingungsdämpfern und Gabelstapleraufnahmen, montiert und lastgetestet in unserem Werk in Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -2058,6 +2058,18 @@
         "Configuration ouverte sur châssis pour salles des machines intérieures, avec radiateur, silencieux d'échappement et filtre à air montés",
         "Châssis en acier renforcé avec supports antivibratiles et ouvertures pour chariot élévateur, assemblé dans notre usine de Yangzhou"
       ]
+    },
+    "perkins-1000kw-open-diesel-generator": {
+      "name": "Groupe diesel Perkins 1000 kW version ouverte",
+      "description": "Groupe électrogène diesel Perkins de 1000 kW monté sur le moteur 4012-46TWG2A dans notre usine de Yangzhou, destiné aux usines, sites miniers et bases logistiques portuaires où une machine de classe 1 MW doit porter la charge de production en continu tout en gardant une réserve pour le démarrage des moteurs.",
+      "features": [
+        "Moteur Perkins 4012-46TWG2A douze cylindres suralimenté avec refroidissement d'air de suralimentation, 1500 tr/min, 50 Hz, triphasé",
+        "1000 kW en puissance principale à 400/230 V, 1250 kVA sous facteur de puissance 0,8",
+        "Alternateur sans balais avec régulateur automatique de tension, accouplement compact à un palier",
+        "Armoire de commande numérique avec démarreur électrique, bornes de démarrage à distance et protection par arrêt",
+        "Configuration ouverte sur châssis pour salles de machines, avec radiateur, silencieux d'échappement, filtre à air et batterie montés",
+        "Châssis en acier renforcé avec supports antivibratiles et passages pour chariot élévateur, assemblé et testé en charge dans notre usine de Yangzhou"
+      ]
     }
   },
   "cookie": {
