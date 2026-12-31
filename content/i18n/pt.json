@@ -2070,6 +2070,20 @@
         "Configuração aberta sobre base para salas de máquinas, com radiador, silencioso de escape, filtro de ar e bateria instalados",
         "Chassi de aço reforçado com coxins antivibração e bolsos para empilhadeira, montado e testado com carga em nossa fábrica de Yangzhou"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Gerador diesel aberto Perkins 616 kW",
+      "description": "Grupo Perkins de base aberta com 616 kW em regime primário (770 kVA), montado sobre o motor de seis cilindros 2806A-E18TTAG5 de 18,13 L na nossa fábrica de Yangzhou, indicado para fábricas de porte médio, câmaras frigoríficas e acampamentos de mineração que o utilizam como potência principal o dia inteiro e ainda precisam de 677,6 kW de reserva na partida de motores grandes.",
+      "features": [
+        "Motor Perkins 2806A-E18TTAG5 de seis cilindros em linha, 18,13 L, diâmetro × curso de 145 × 183 mm, 1500 rpm, regulação eletrônica",
+        "616 kW primários a 230/400 V, 770 kVA com fator de potência 0,8; 677,6 kW de reserva para picos de partida",
+        "Alternador síncrono sem escovas KCI-616 bobinado na nossa própria oficina, IP23, isolação classe H, ligação estrela trifásica de quatro fios",
+        "Regulação de tensão dentro de 0,5 % em regime permanente e 15 % em regime transitório, com recuperação em 3 segundos ou menos",
+        "Consumo de 205 g/kWh em plena carga e cárter de 62 L, o que alonga os intervalos de manutenção em serviço contínuo",
+        "Base aberta com radiador, filtro de ar, silencioso de escape e bateria já montados, de modo que o grupo entra numa sala de máquinas existente",
+        "Dimensões de 4600 × 1500 × 2300 mm com 5450 kg, com pontos de içamento e coxins antivibração",
+        "Resistência de isolamento verificada e teste em carga realizado na nossa fábrica de Yangzhou antes do embalamento"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8.000 kg",
     "fuel196g": "aprox. 196 g/kWh a 100% de carga",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3.900 kg"
+    "weightC450": "3.900 kg",
+    "fuel205g": "aprox. 205 g/kWh a 100 % de carga",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5.450 kg"
   },
   "powerUnits": {
     "kw": "kW",

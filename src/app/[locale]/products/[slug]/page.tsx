@@ -92,6 +92,9 @@ const VALUE_MAP: Record<string, string> = {
   'approx. 196 g/kWh at 100% load': 'fuel196g',
   '3300 × 1400 × 1970 mm': 'dimsC450',
   '3,900 kg': 'weightC450',
+  'approx. 205 g/kWh at 100% load': 'fuel205g',
+  '4600 × 1500 × 2300 mm': 'dimsP616',
+  '5,450 kg': 'weightP616',
 };
 
 export function generateStaticParams() {

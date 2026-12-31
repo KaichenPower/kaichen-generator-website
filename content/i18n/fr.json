@@ -2070,6 +2070,20 @@
         "Configuration ouverte sur châssis pour salles de machines, avec radiateur, silencieux d'échappement, filtre à air et batterie montés",
         "Châssis en acier renforcé avec supports antivibratiles et passages pour chariot élévateur, assemblé et testé en charge dans notre usine de Yangzhou"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Groupe électrogène diesel ouvert Perkins 616 kW",
+      "description": "Groupe Perkins à châssis ouvert de 616 kW en puissance principale (770 kVA), monté sur le moteur six cylindres 2806A-E18TTAG5 de 18,13 L dans notre usine de Yangzhou, destiné aux usines de taille moyenne, entrepôts frigorifiques et camps miniers qui le font tourner toute la journée en puissance principale tout en gardant 677,6 kW de réserve au démarrage de gros moteurs.",
+      "features": [
+        "Moteur Perkins 2806A-E18TTAG5 six cylindres en ligne, 18,13 L, alésage × course 145 × 183 mm, 1500 tr/min, régulation électronique",
+        "616 kW en puissance principale à 230/400 V, 770 kVA à facteur de puissance 0,8 ; 677,6 kW en secours pour les pointes de démarrage",
+        "Alternateur synchrone sans balais KCI-616 bobiné dans notre atelier, IP23, isolation classe H, couplage étoile triphasé quatre fils",
+        "Régulation de tension à 0,5 % en régime établi et 15 % en régime transitoire, avec retour en 3 secondes au maximum",
+        "Consommation de 205 g/kWh à pleine charge et carter d’huile de 62 L, ce qui allonge les intervalles d’entretien en service continu",
+        "Châssis ouvert avec radiateur, filtre à air, silencieux d’échappement et batterie déjà montés : le groupe s’installe dans une salle des machines existante",
+        "Encombrement de 4600 × 1500 × 2300 mm pour 5450 kg, avec points de levage et silentblocs",
+        "Résistance d’isolement contrôlée et essai en charge réalisés dans notre usine de Yangzhou avant emballage"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8 000 kg",
     "fuel196g": "env. 196 g/kWh à 100 % de charge",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3 900 kg"
+    "weightC450": "3 900 kg",
+    "fuel205g": "env. 205 g/kWh à 100 % de charge",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5 450 kg"
   },
   "powerUnits": {
     "kw": "kW",

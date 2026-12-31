@@ -2070,6 +2070,20 @@
         "Konfigurasi rangka terbuka untuk ruang mesin, lengkap dengan radiator, peredam knalpot, filter udara, dan set aki",
         "Rangka baja tugas berat dengan dudukan anti-getaran dan lubang forklift, dirakit dan diuji beban di pabrik kami di Yangzhou"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Genset diesel open Perkins 616 kW",
+      "description": "Genset Perkins rangka terbuka dengan daya utama 616 kW (770 kVA), dibangun di atas mesin 6 silinder 2806A-E18TTAG5 berkapasitas 18,13 L di pabrik kami di Yangzhou, ditujukan untuk pabrik menengah, cold storage, dan camp tambang yang menjalankannya sebagai daya utama sepanjang hari namun tetap memerlukan cadangan 677,6 kW saat motor besar start.",
+      "features": [
+        "Mesin Perkins 2806A-E18TTAG5 6 silinder sebaris, 18,13 L, bore × stroke 145 × 183 mm, 1500 rpm, pengaturan elektronik",
+        "616 kW daya utama pada 230/400 V, 770 kVA pada faktor daya 0,8; 677,6 kW daya cadangan untuk lonjakan start",
+        "Alternator sinkron tanpa sikat KCI-616 dililit di bengkel kami sendiri, IP23, isolasi kelas H, sambungan bintang 3 fase 4 kabel",
+        "Regulasi tegangan dalam 0,5% kondisi tunak dan 15% pada kondisi transien, pulih dalam 3 detik atau kurang",
+        "Konsumsi bahan bakar 205 g/kWh pada beban nominal dengan bak oli 62 L, sehingga interval servis panjang pada operasi terus-menerus",
+        "Rangka terbuka dengan radiator, filter udara, knalpot, dan set aki sudah terpasang, sehingga genset langsung masuk ke ruang mesin yang ada",
+        "Dimensi alas 4600 × 1500 × 2300 mm dengan bobot 5450 kg, dilengkapi titik angkat dan dudukan anti-getar",
+        "Tahanan isolasi diperiksa dan uji beban dilakukan di pabrik kami di Yangzhou sebelum pengemasan"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8.000 kg",
     "fuel196g": "sekitar 196 g/kWh pada beban 100%",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3.900 kg"
+    "weightC450": "3.900 kg",
+    "fuel205g": "sekitar 205 g/kWh pada beban 100%",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5.450 kg"
   },
   "powerUnits": {
     "kw": "kW",

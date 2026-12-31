@@ -2070,6 +2070,20 @@
         "Makine daireleri için açık şasi düzeni; radyatör, egzoz susturucusu, hava filtresi ve akü takımı monte edilmiş",
         "Titreşim önleyici takozlar ve forklift cepleri olan ağır hizmet çelik şasi; Yangzhou fabrikamızda monte edilip yük testinden geçirildi"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Perkins 616 kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda 18,13 L hacimli 2806A-E18TTAG5 altı silindirli motor üzerine kurulan, 616 kW sürekli (770 kVA) güce sahip açık şasi Perkins jeneratör; makineyi gün boyu sürekli güç olarak çalıştıran ve büyük motorlar kalkışta 677,6 kW yedek güce ihtiyaç duyan orta ölçekli fabrikalar, soğuk hava depoları ve maden kampları için.",
+      "features": [
+        "Perkins 2806A-E18TTAG5 altı silindirli sıralı motor, 18,13 L, 145 × 183 mm çap × strok, 1500 dev/dk, elektronik regülasyon",
+        "230/400 V’ta 616 kW sürekli güç, 0,8 güç faktöründe 770 kVA; kalkış tepeleri için 677,6 kW yedek güç",
+        "Kendi atölyemizde sarılan KCI-616 fırçasız senkron alternatör, IP23, H sınıfı izolasyon, üç fazlı dört telli yıldız bağlantı",
+        "Gerilim regülasyonu sürekli durumda %0,5, geçici durumda %15 sapma içinde ve en fazla 3 saniyede toparlanma",
+        "Nominal yükte 205 g/kWh yakıt tüketimi ve 62 L yağ karteri sayesinde sürekli çalışmada uzun bakım aralıkları",
+        "Radyatör, hava filtresi, egzoz susturucusu ve akü seti takılı açık şasi düzeni; jeneratör mevcut makine dairesine doğrudan girer",
+        "5450 kg ağırlıkta 4600 × 1500 × 2300 mm taban ölçüsü, kaldırma noktaları ve titreşim takozları",
+        "Paketlemeden önce Yangzhou fabrikamızda izolasyon direnci kontrolü ve yük testi yapılır"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8.000 kg",
     "fuel196g": "%100 yükte yaklaşık 196 g/kWh",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3.900 kg"
+    "weightC450": "3.900 kg",
+    "fuel205g": "yaklaşık 205 g/kWh, %100 yükte",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5.450 kg"
   },
   "powerUnits": {
     "kw": "kW",

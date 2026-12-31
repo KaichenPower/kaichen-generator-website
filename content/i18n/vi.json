@@ -2070,6 +2070,20 @@
         "Kết cấu khung hở cho phòng máy, kèm két nước, bộ giảm âm ống xả, lọc gió và bộ ắc quy",
         "Khung thép chịu lực với chân chống rung và lỗ càng nâng, lắp ráp và chạy thử có tải tại nhà máy Dương Châu của chúng tôi"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Máy phát điện diesel hở Perkins 616 kW",
+      "description": "Tổ máy Perkins khung hở, công suất chính 616 kW (770 kVA), lắp trên động cơ 6 xi-lanh 2806A-E18TTAG5 dung tích 18,13 L tại nhà máy Yangzhou của chúng tôi, dành cho nhà máy quy mô vừa, kho lạnh và trại mỏ chạy máy suốt ngày ở chế độ công suất chính mà vẫn cần 677,6 kW dự phòng khi khởi động động cơ lớn.",
+      "features": [
+        "Động cơ Perkins 2806A-E18TTAG5 6 xi-lanh thẳng hàng, 18,13 L, đường kính × hành trình 145 × 183 mm, 1500 vòng/phút, điều khiển điện tử",
+        "616 kW công suất chính tại 230/400 V, 770 kVA ở hệ số công suất 0,8; 677,6 kW dự phòng cho các đỉnh khởi động",
+        "Máy phát đồng bộ không chổi than KCI-616 do xưởng của chúng tôi quấn, IP23, cách điện cấp H, đấu sao 3 pha 4 dây",
+        "Điện áp ổn định trong 0,5% ở chế độ xác lập và 15% khi quá độ, phục hồi trong tối đa 3 giây",
+        "Suất tiêu hao nhiên liệu 205 g/kWh ở tải định mức cùng cácte dầu 62 L, giúp kéo dài chu kỳ bảo dưỡng khi chạy liên tục",
+        "Kết cấu khung hở đã lắp sẵn két nước, lọc gió, bộ giảm thanh xả và bộ ắc quy nên có thể đưa ngay vào phòng máy hiện hữu",
+        "Kích thước chân đế 4600 × 1500 × 2300 mm, khối lượng 5450 kg, có điểm móc cẩu và gối chống rung",
+        "Kiểm tra điện trở cách điện và chạy thử có tải tại nhà máy Yangzhou trước khi đóng gói"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8.000 kg",
     "fuel196g": "khoảng 196 g/kWh ở tải 100%",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3.900 kg"
+    "weightC450": "3.900 kg",
+    "fuel205g": "khoảng 205 g/kWh ở tải 100%",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5.450 kg"
   },
   "powerUnits": {
     "kw": "kW",

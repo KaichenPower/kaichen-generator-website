@@ -1,0 +1,31 @@
+source: knowledge_base
+name: Perkins 616kW Open Diesel Generator
+image: /images/products/perkins-616kw-open.jpg
+brand: Perkins
+powerKVA: 770
+type: open
+category: other-oem
+description: A 616 kW prime (770 kVA) open-frame Perkins set built on the 18.13 L 2806A-E18TTAG5 six-cylinder engine at our Yangzhou factory, aimed at mid-size factories, cold stores and mine camps that run the machine as prime power all day and still want 677.6 kW of standby headroom when a big motor starts.
+features:
+  - Perkins 2806A-E18TTAG5 six-cylinder in-line engine, 18.13 L, 145 x 183 mm bore and stroke, 1500 rpm, electronically governed
+  - 616 kW prime at 230/400V, 770 kVA at 0.8 power factor; 677.6 kW standby for peak starts
+  - KCI-616 brushless synchronous alternator wound in our own workshop, IP23, Class H insulation, three-phase four-wire Y connection
+  - Voltage regulation within 0.5% steady state and 15% transient deviation, recovering in 3 seconds or less
+  - 205 g/kWh fuel consumption at rated load with a 62 L oil sump, keeping service intervals long on continuous duty
+  - Open skid layout with radiator, air cleaner, exhaust silencer and battery set already fitted, so the set drops into an existing machine room
+  - 4600 x 1500 x 2300 mm footprint at 5450 kg, with lifting points and anti-vibration mounts
+  - Insulation resistance checked and load-tested at our Yangzhou factory before packing
+specs:
+  Prime power: 616 kW / 770 kVA
+  Standby power: 677.6 kW / 847 kVA
+  Engine: Perkins 2806A-E18TTAG5 series
+  Alternator: Brushless self-excited
+  Voltage: 400/230V, 50Hz, 3-phase
+  Control: Digital controller
+  Starting: Electric start, 24V
+  Cooling: Water-cooled radiator
+  Fuel consumption: approx. 205 g/kWh at 100% load
+  Noise level: 102 dB(A) at 7m
+  Dimensions: 4600 × 1500 × 2300 mm
+  Weight: 5,450 kg
+  Frame: Heavy-duty skid with anti-vibration mounts

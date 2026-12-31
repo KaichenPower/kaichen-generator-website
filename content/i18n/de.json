@@ -2070,6 +2070,20 @@
         "Offene Rahmenbauweise für Maschinenräume, mit Kühler, Abgasschalldämpfer, Luftfilter und Batteriesatz ausgestattet",
         "Schwerer Stahlgrundrahmen mit Schwingungsdämpfern und Gabelstapleraufnahmen, montiert und lastgetestet in unserem Werk in Yangzhou"
       ]
+    },
+    "perkins-616kw-open-diesel-generator": {
+      "name": "Perkins 616 kW Dieselgenerator, offene Ausführung",
+      "description": "Offenes Perkins-Aggregat mit 616 kW Dauerleistung (770 kVA), aufgebaut auf dem 18,13-l-Sechszylindermotor 2806A-E18TTAG5 in unserem Werk in Yangzhou – für mittelständische Fabriken, Kühlhäuser und Minencamps, die das Aggregat den ganzen Tag als Dauerleistung fahren und beim Anlauf großer Motoren trotzdem 677,6 kW Reserveleistung brauchen.",
+      "features": [
+        "Perkins 2806A-E18TTAG5 Sechszylinder-Reihenmotor, 18,13 l, Bohrung × Hub 145 × 183 mm, 1500 U/min, elektronisch geregelt",
+        "616 kW Dauerleistung bei 230/400 V, 770 kVA bei Leistungsfaktor 0,8; 677,6 kW Reserveleistung für Anlaufspitzen",
+        "Bürstenloser Synchron-Generator KCI-616 aus eigener Wicklung, IP23, Isolationsklasse H, Drehstrom-Vierleiter in Y-Schaltung",
+        "Spannungsregelung innerhalb 0,5 % im Beharrungszustand und 15 % bei Laststößen, Rückregelung in höchstens 3 Sekunden",
+        "205 g/kWh Kraftstoffverbrauch bei Nennlast und 62 l Ölvorrat, damit die Wartungsintervalle im Dauerbetrieb lang bleiben",
+        "Offene Rahmenbauweise mit bereits montiertem Kühler, Luftfilter, Abgasschalldämpfer und Batteriesatz, sodass das Aggregat in einen vorhandenen Maschinenraum passt",
+        "Grundfläche 4600 × 1500 × 2300 mm bei 5450 kg, mit Anschlagpunkten und Schwingungsdämpfern",
+        "Isolationswiderstand geprüft und lastgetestet in unserem Werk in Yangzhou vor der Verpackung"
+      ]
     }
   },
   "cookie": {
@@ -2192,7 +2206,10 @@
     "weightC800": "8.000 kg",
     "fuel196g": "ca. 196 g/kWh bei 100 % Last",
     "dimsC450": "3300 × 1400 × 1970 mm",
-    "weightC450": "3.900 kg"
+    "weightC450": "3.900 kg",
+    "fuel205g": "ca. 205 g/kWh bei 100 % Last",
+    "dimsP616": "4600 × 1500 × 2300 mm",
+    "weightP616": "5.450 kg"
   },
   "powerUnits": {
     "kw": "kW",
