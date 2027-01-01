@@ -238,6 +238,13 @@
       "post": "content/blog/flooded-diesel-generator-recovery.md",
       "published_on": "2026-12-30",
       "brand": "Yuchai"
+    },
+    {
+      "source": "Volvo 250kW standard.jpg",
+      "copied_to": "public/images/blog/generator-break-in-first-50-hours.jpg",
+      "post": "content/blog/generator-break-in-first-50-hours.md",
+      "published_on": "2027-01-01",
+      "brand": "Volvo"
     }
   ]
 }
