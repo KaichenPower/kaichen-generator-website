@@ -44,7 +44,7 @@ export function getAllProducts(): ProductData[] {
   const dir = path.join(process.cwd(), 'content', 'products');
   if (!fs.existsSync(dir)) return [];
   const files = fs.readdirSync(dir).filter((f) => f.endsWith('.yaml'));
-  return files
+  const products = files
     .map((file) => {
       const slug = file.replace('.yaml', '');
       const raw = fs.readFileSync(path.join(dir, file), 'utf8');
@@ -52,8 +52,23 @@ export function getAllProducts(): ProductData[] {
       const name = (data.name as string) || slug;
       return { slug, urlSlug: slugify(name), ...data, name } as ProductData;
     })
-    .filter((p) => p.source === 'knowledge_base')
-    .sort((a, b) => (Number(a.powerKVA) || 0) - (Number(b.powerKVA) || 0));
+    .filter((p) => p.source === 'knowledge_base');
+
+  // 同名产品会生成相同 urlSlug（历史批量导入的重复记录），这里只保留一条，
+  // 优先保留文件名与 urlSlug 完全一致的记录，其次保留文件名最短（无 -2/-3 后缀）的
+  const seen = new Set<string>();
+  const unique = products
+    .sort((a, b) => {
+      const score = (p: ProductData) => (p.slug === p.urlSlug ? 0 : 1) + p.slug.length / 1000;
+      return score(a) - score(b);
+    })
+    .filter((p) => {
+      if (seen.has(p.urlSlug)) return false;
+      seen.add(p.urlSlug);
+      return true;
+    });
+
+  return unique.sort((a, b) => (Number(a.powerKVA) || 0) - (Number(b.powerKVA) || 0));
 }
 
 // 读取单个产品详情
