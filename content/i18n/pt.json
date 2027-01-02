@@ -2084,6 +2084,20 @@
         "Dimensões de 4600 × 1500 × 2300 mm com 5450 kg, com pontos de içamento e coxins antivibração",
         "Resistência de isolamento verificada e teste em carga realizado na nossa fábrica de Yangzhou antes do embalamento"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Gerador diesel Weichai 800 kW aberto",
+      "description": "Grupo gerador diesel Weichai de 800 kW em regime principal (1000 kVA) com motor de 12 cilindros 12M33D968E310, montado e testado sob carga na nossa fábrica de Yangzhou para fábricas, câmaras frigoríficas e minas que o utilizam como fonte principal todo o dia e precisam de 880 kW de reserva quando arranca um motor grande.",
+      "features": [
+        "Motor Weichai 12M33D968E310 de doze cilindros turboalimentado e com arrefecimento do ar de admissão, 1500 rpm, 50 Hz, regulado para serviço contínuo",
+        "800 kW em regime principal a 400/230 V, 1000 kVA com fator de potência 0,8; 880 kW de emergência para correntes de arranque",
+        "Alternador sem escovas autoexcitado com regulador automático de tensão, acoplado à caixa do volante",
+        "Controlador digital com arranque elétrico, terminais de arranque remoto e proteções de baixa pressão de óleo, alta temperatura da água e sobrevelocidade",
+        "Base aberta com radiador, filtro de ar, silenciador e bateria de 24 V já instalados, pronta para uma sala de máquinas existente",
+        "Chassi de aço reforçado com apoios antivibração e pontos de elevação para grua ou empilhador",
+        "Testado em banco de carga de 0 a 110 % na fábrica de Yangzhou, com registo de resistência de isolamento e verificação da cablagem antes do embalamento",
+        "Garantia de um ano ou 1000 horas, marcação OEM/ODM e embalagem de exportação a partir de Yangzhou"
+      ]
     }
   },
   "cookie": {

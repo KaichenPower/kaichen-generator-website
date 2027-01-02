@@ -2084,6 +2084,20 @@
         "Encombrement de 4600 × 1500 × 2300 mm pour 5450 kg, avec points de levage et silentblocs",
         "Résistance d’isolement contrôlée et essai en charge réalisés dans notre usine de Yangzhou avant emballage"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Groupe électrogène diesel Weichai 800 kW ouvert",
+      "description": "Groupe électrogène diesel Weichai de 800 kW en régime principal (1000 kVA) équipé du moteur 12 cylindres 12M33D968E310, assemblé et testé en charge dans notre usine de Yangzhou pour les usines, entrepôts frigorifiques et sites miniers qui l'utilisent comme source principale toute la journée et ont besoin de 880 kW de réserve au démarrage d'un gros moteur.",
+      "features": [
+        "Moteur Weichai 12M33D968E310 à douze cylindres, turbocompressé et refroidi par air de suralimentation, 1500 tr/min, 50 Hz, réglé pour le régime principal continu",
+        "800 kW en régime principal à 400/230 V, 1000 kVA à facteur de puissance 0,8 ; 880 kW en secours pour les courants de démarrage",
+        "Alternateur sans balais auto-excité avec régulateur automatique de tension, accouplé au carter de volant",
+        "Contrôleur numérique avec démarrage électrique, bornes de démarrage à distance et protections contre pression d'huile basse, température d'eau élevée et survitesse",
+        "Châssis ouvert avec radiateur, filtre à air, silencieux et batterie 24 V déjà montés, prêt pour une salle des machines existante",
+        "Châssis en acier renforcé avec supports antivibratiles et points de levage pour grue ou chariot élévateur",
+        "Testé sur banc de charge de 0 à 110 % dans notre usine de Yangzhou, avec relevé de résistance d'isolement et contrôle du câblage avant emballage",
+        "Garantie d'un an ou 1000 heures, marquage OEM/ODM et emballage export depuis Yangzhou"
+      ]
     }
   },
   "cookie": {

@@ -2084,6 +2084,20 @@
         "Dimensi alas 4600 × 1500 × 2300 mm dengan bobot 5450 kg, dilengkapi titik angkat dan dudukan anti-getar",
         "Tahanan isolasi diperiksa dan uji beban dilakukan di pabrik kami di Yangzhou sebelum pengemasan"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Genset Diesel Weichai 800 kW Tipe Terbuka",
+      "description": "Genset diesel Weichai 800 kW prime (1000 kVA) dengan mesin 12 silinder 12M33D968E310, dirakit dan diuji beban di pabrik kami di Yangzhou untuk pabrik, gudang pendingin, dan lokasi tambang yang memakainya sebagai sumber utama sepanjang hari dan tetap butuh cadangan 880 kW saat motor besar dihidupkan.",
+      "features": [
+        "Mesin Weichai 12M33D968E310 dua belas silinder turbocharger dengan pendingin udara pengisian, 1500 rpm, 50 Hz, disetel untuk layanan prime terus-menerus",
+        "800 kW prime pada 400/230 V, 1000 kVA pada faktor daya 0,8; 880 kW standby untuk arus start",
+        "Alternator brushless self-excited dengan regulator tegangan otomatis, terpasang langsung pada rumah flywheel",
+        "Panel kontrol digital dengan start elektrik, terminal start jarak jauh, dan proteksi tekanan oli rendah, suhu air tinggi, serta overspeed",
+        "Rangka terbuka dengan radiator, filter udara, peredam knalpot, dan baterai 24 V sudah terpasang, siap masuk ruang mesin yang ada",
+        "Rangka baja diperkuat dengan dudukan anti-getar dan titik angkat untuk crane atau forklift",
+        "Diuji di load bank dua tahap 0 sampai 110% di pabrik Yangzhou, dengan catatan tahanan isolasi dan pemeriksaan kabel sebelum pengepakan",
+        "Garansi satu tahun atau 1000 jam, label OEM/ODM, dan pengepakan ekspor dari Yangzhou"
+      ]
     }
   },
   "cookie": {

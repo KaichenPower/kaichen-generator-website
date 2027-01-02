@@ -2084,6 +2084,20 @@
         "Grundfläche 4600 × 1500 × 2300 mm bei 5450 kg, mit Anschlagpunkten und Schwingungsdämpfern",
         "Isolationswiderstand geprüft und lastgetestet in unserem Werk in Yangzhou vor der Verpackung"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Weichai 800 kW Dieselaggregat, offene Bauart",
+      "description": "Offenes Weichai-Dieselaggregat mit 800 kW Dauerleistung (1000 kVA) auf dem Zwölfzylindermotor 12M33D968E310, in unserem Werk in Yangzhou montiert und unter Last geprüft – für Fabriken, Kühlhäuser und Bergbaustandorte, die es den ganzen Tag als Hauptversorgung betreiben und beim Anlauf eines großen Motors noch 880 kW Reserve benötigen.",
+      "features": [
+        "Zwölfzylindermotor Weichai 12M33D968E310, turboaufgeladen und ladeluftgekühlt, 1500 U/min, 50 Hz, für Dauerbetrieb eingestellt",
+        "800 kW Dauerleistung bei 400/230 V, 1000 kVA bei Leistungsfaktor 0,8; 880 kW Reserveleistung für Anlaufströme",
+        "Bürstenloser, selbsterregter Generator mit automatischem Spannungsregler, direkt am Schwungradgehäuse angeflanscht",
+        "Digitales Steuergerät mit Elektrostart, Klemmen für Fernstart und Abschaltung bei niedrigem Öldruck, hoher Wassertemperatur und Überdrehzahl",
+        "Offener Grundrahmen mit Kühler, Luftfilter, Abgasschalldämpfer und 24-V-Batterie bereits montiert – bereit für einen vorhandenen Maschinenraum",
+        "Verstärkter Stahlgrundrahmen mit Schwingungsdämpfern und Anschlagpunkten für Kran oder Gabelstapler",
+        "Lasttest von 0 bis 110 % im Werk Yangzhou, mit protokolliertem Isolationswiderstand und Verdrahtungsprüfung vor der Verpackung",
+        "Ein Jahr oder 1000 Betriebsstunden Garantie, OEM/ODM-Kennzeichnung und Exportverpackung ab Yangzhou"
+      ]
     }
   },
   "cookie": {

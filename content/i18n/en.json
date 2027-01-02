@@ -2055,6 +2055,20 @@
         "4600 x 1500 x 2300 mm footprint at 5450 kg, with lifting points and anti-vibration mounts",
         "Insulation resistance checked and load-tested at our Yangzhou factory before packing"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Weichai 800kW Open Diesel Generator",
+      "description": "An 800 kW prime (1000 kVA) open-frame Weichai set on the 12-cylinder 12M33D968E310 engine, assembled and load-tested at our Yangzhou factory for plants, cold stores and mining sites that run the machine as their main power source all day and still need 880 kW of standby headroom when a large motor starts across the line.",
+      "features": [
+        "Weichai 12M33D968E310 twelve-cylinder turbocharged and aftercooled engine, 1500 rpm, 50Hz, governed for continuous prime duty",
+        "800 kW prime at 400/230V, 1000 kVA at 0.8 power factor; 880 kW standby for peak starting currents",
+        "Brushless self-excited alternator with automatic voltage regulator, close-coupled to the flywheel housing",
+        "Digital controller with electric start, remote start terminals and shutdown protection on low oil pressure, high water temperature and overspeed",
+        "Open skid build with radiator, air cleaner, exhaust silencer and 24V battery set already fitted, so the set drops straight into an existing machine room",
+        "Heavy-duty steel baseframe with anti-vibration mounts and lifting points for crane or forklift handling",
+        "Two-stage load bank tested from 0 to 110% at our Yangzhou factory, with insulation resistance and wiring checks recorded before packing",
+        "Supplied with a one-year or 1000-hour warranty, OEM/ODM labelling and export packing arranged from Yangzhou"
+      ]
     }
   },
   "aboutExtended": {

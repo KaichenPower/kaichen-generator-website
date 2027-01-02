@@ -2084,6 +2084,20 @@
         "Kích thước chân đế 4600 × 1500 × 2300 mm, khối lượng 5450 kg, có điểm móc cẩu và gối chống rung",
         "Kiểm tra điện trở cách điện và chạy thử có tải tại nhà máy Yangzhou trước khi đóng gói"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Máy phát điện diesel Weichai 800 kW kiểu hở",
+      "description": "Tổ máy phát điện diesel Weichai công suất chính 800 kW (1000 kVA) dùng động cơ 12 xy-lanh 12M33D968E310, được lắp ráp và chạy thử tải tại nhà máy Yangzhou của chúng tôi cho các nhà máy, kho lạnh và mỏ — nơi máy chạy làm nguồn chính cả ngày và vẫn cần 880 kW dự phòng khi một động cơ lớn khởi động.",
+      "features": [
+        "Động cơ Weichai 12M33D968E310 12 xy-lanh tăng áp có làm mát khí nạp, 1500 vòng/phút, 50 Hz, hiệu chỉnh cho chế độ chạy liên tục",
+        "800 kW công suất chính ở 400/230 V, 1000 kVA với hệ số công suất 0,8; 880 kW dự phòng cho dòng khởi động",
+        "Máy phát không chổi than tự kích từ với bộ điều chỉnh điện áp tự động, lắp đồng trục với vỏ bánh đà",
+        "Bộ điều khiển kỹ thuật số có khởi động điện, đầu cực khởi động từ xa và bảo vệ khi áp suất dầu thấp, nhiệt độ nước cao, vượt tốc",
+        "Khung hở đã lắp sẵn két nước, lọc gió, bộ giảm âm và ắc quy 24 V, sẵn sàng đặt vào phòng máy hiện hữu",
+        "Khung đế thép gia cường có chân chống rung và điểm móc cẩu cho cần cẩu hoặc xe nâng",
+        "Chạy thử trên giàn tải hai cấp từ 0 đến 110% tại nhà máy Yangzhou, có ghi nhận điện trở cách điện và kiểm tra đường dây trước khi đóng gói",
+        "Bảo hành một năm hoặc 1000 giờ, dán nhãn OEM/ODM và đóng gói xuất khẩu từ Yangzhou"
+      ]
     }
   },
   "cookie": {

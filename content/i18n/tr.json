@@ -2084,6 +2084,20 @@
         "5450 kg ağırlıkta 4600 × 1500 × 2300 mm taban ölçüsü, kaldırma noktaları ve titreşim takozları",
         "Paketlemeden önce Yangzhou fabrikamızda izolasyon direnci kontrolü ve yük testi yapılır"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Weichai 800 kW Açık Tip Dizel Jeneratör",
+      "description": "Yangzhou fabrikamızda monte edilip yük altında test edilen, 12 silindirli 12M33D968E310 motorlu 800 kW sürekli (1000 kVA) açık şasi Weichai dizel jeneratör; üretimini gün boyu bu makineyle sürdüren fabrikalar, soğuk hava depoları ve maden sahaları için, büyük bir motor yol verirken 880 kW yedek güce ihtiyaç duyan tesisler düşünülerek hazırlandı.",
+      "features": [
+        "Weichai 12M33D968E310 on iki silindirli turboşarjlı ve ara soğutmalı motor, 1500 d/d, 50 Hz, sürekli prime çalışmaya göre ayarlı",
+        "400/230 V'ta 800 kW prime güç, 0,8 güç faktöründe 1000 kVA; yol alma akımları için 880 kW standby güç",
+        "Otomatik gerilim regülatörlü fırçasız kendinden ikazlı alternatör, volan muhafazasına doğrudan bağlı",
+        "Elektrikli marş, uzaktan start klemensleri ve düşük yağ basıncı, yüksek su sıcaklığı, aşırı devir korumalı dijital kontrol cihazı",
+        "Radyatör, hava filtresi, egzoz susturucusu ve 24 V akü takılı açık şasi; mevcut makine dairesine doğrudan kurulabilir",
+        "Vinç veya forklift ile taşımak için kaldırma noktaları ve titreşim takozları bulunan güçlendirilmiş çelik taban şasi",
+        "Yangzhou fabrikamızda %0–110 arası iki kademeli yük bankası testi; ambalajdan önce izolasyon direnci ve kablo kontrolü kayıt altına alınır",
+        "Bir yıl veya 1000 saat garanti, OEM/ODM etiketleme ve Yangzhou'dan ihracat ambalajı"
+      ]
     }
   },
   "cookie": {

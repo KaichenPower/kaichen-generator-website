@@ -2084,6 +2084,20 @@
         "Huella de 4600 × 1500 × 2300 mm con 5450 kg, con puntos de izado y apoyos antivibración",
         "Resistencia de aislamiento verificada y prueba con carga realizada en nuestra fábrica de Yangzhou antes del embalaje"
       ]
+    },
+    "weichai-800kw-open-diesel-generator": {
+      "name": "Generador diésel Weichai 800 kW de tipo abierto",
+      "description": "Grupo electrógeno diésel Weichai de 800 kW en servicio continuo (1000 kVA) con motor de 12 cilindros 12M33D968E310, montado y probado con carga en nuestra fábrica de Yangzhou para plantas, cámaras frigoríficas y explotaciones mineras que lo usan como fuente principal todo el día y necesitan 880 kW de reserva cuando arranca un motor grande.",
+      "features": [
+        "Motor Weichai 12M33D968E310 de doce cilindros turboalimentado y con posenfriador, 1500 rpm, 50 Hz, regulado para servicio continuo",
+        "800 kW en servicio continuo a 400/230 V, 1000 kVA con factor de potencia 0,8; 880 kW de emergencia para corrientes de arranque",
+        "Alternador sin escobillas autoexcitado con regulador automático de tensión, acoplado al cárter del volante",
+        "Controlador digital con arranque eléctrico, bornes de arranque remoto y protecciones por baja presión de aceite, alta temperatura del agua y sobrevelocidad",
+        "Bastidor abierto con radiador, filtro de aire, silenciador y batería de 24 V ya instalados, listo para una sala de máquinas existente",
+        "Bastidor de acero reforzado con apoyos antivibración y puntos de izado para grúa o carretilla",
+        "Probado en banco de carga de 0 a 110 % en nuestra fábrica de Yangzhou, con registro de resistencia de aislamiento y del cableado antes del embalaje",
+        "Garantía de un año o 1000 horas, etiquetado OEM/ODM y embalaje de exportación desde Yangzhou"
+      ]
     }
   },
   "cookie": {
